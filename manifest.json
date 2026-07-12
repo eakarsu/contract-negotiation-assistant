@@ -1,0 +1,30 @@
+{
+  "id": "contract-negotiation-assistant",
+  "title": "Contract Negotiation Assistant App",
+  "industry": "Legal, Compliance & Risk",
+  "industryId": "legal-compliance-risk",
+  "specialization": "Contract Negotiation Assistant",
+  "sourcePlatformGroup": "contracts-procurement-platform",
+  "sources": [
+    "AIContractLifecycleManager",
+    "AIContractNegotiationAssistant",
+    "AISportsAgentContractAnalyzer",
+    "AIStrategicSourcingNegotiation"
+  ],
+  "featureCount": 263,
+  "candidateFeatureCount": 411,
+  "eliminatedSimilarFeatures": 148,
+  "evidenceCount": 679,
+  "aiPageCount": 0,
+  "sourceAIPageCount": 0,
+  "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
+  "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
+  "database": "database.sqlite",
+  "databaseSeed": {
+    "seededProjects": 2,
+    "seededTables": 28,
+    "seededRows": 430
+  },
+  "visibleFeatureCount": 69,
+  "featureVisibilityMode": "seeded-or-ai"
+}
