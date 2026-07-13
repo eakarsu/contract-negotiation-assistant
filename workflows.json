@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "appId": "contract-negotiation-assistant",
+  "workflows": [
+    {
+      "id": "contract-upload", "title": "Contract File Intake", "description": "Capture contracts, amendments, schedules, exhibits, and diligence files with an explicit local or configured source.",
+      "fields": [{"key":"batchRef","label":"Upload Batch","type":"text","required":true},{"key":"contractName","label":"Contract Name","type":"text","required":true},{"key":"fileType","label":"File Type","type":"select","required":true,"options":["Contract","Amendment","Schedule","Exhibit","Diligence file"]},{"key":"source","label":"File Source","type":"select","required":true,"options":["Local upload","Manual record","Configured repository"]},{"key":"matterOwner","label":"Matter Owner","type":"text","required":true}],
+      "states": ["draft","uploaded","extracting","validated","rejected"],
+      "transitions": [{"id":"upload","label":"Record Upload","from":["draft"],"to":"uploaded"},{"id":"extract","label":"Extract File","from":["uploaded"],"to":"extracting"},{"id":"validate","label":"Validate File","from":["extracting"],"to":"validated"},{"id":"reject","label":"Reject File","from":["uploaded","extracting"],"to":"rejected"}],
+      "seeds": [{"id":"contract-file-1001","state":"draft","batchRef":"CTR-BATCH-0713","contractName":"Northstar SaaS Master Agreement","fileType":"Contract","source":"Local upload","matterOwner":"Jordan Ellis"}]
+    },
+    {
+      "id": "clause-extraction", "title": "Clause Extraction Review", "description": "Extract clause types, section references, risky language, obligations, and negotiation positions for legal validation.",
+      "fields": [{"key":"contractRef","label":"Contract Reference","type":"text","required":true},{"key":"clauseScope","label":"Clause Scope","type":"select","required":true,"options":["All clauses","Liability","Privacy","Termination","Renewal","Commercial"]},{"key":"extractionMode","label":"Extraction Mode","type":"select","required":true,"options":["Local rules","Manual review","Configured AI provider"]},{"key":"materialityThreshold","label":"Materiality Threshold","type":"number","required":true},{"key":"reviewer","label":"Legal Reviewer","type":"text","required":true}],
+      "states": ["queued","extracting","findings-ready","review","accepted","correction-needed"],
+      "transitions": [{"id":"extract","label":"Extract Clauses","from":["queued","correction-needed"],"to":"extracting"},{"id":"findings","label":"Save Findings","from":["extracting"],"to":"findings-ready"},{"id":"review","label":"Start Review","from":["findings-ready"],"to":"review"},{"id":"accept","label":"Accept Extraction","from":["review"],"to":"accepted"},{"id":"correct","label":"Request Correction","from":["review"],"to":"correction-needed"}],
+      "seeds": [{"id":"clause-run-1001","state":"queued","contractRef":"CTR-2026-044","clauseScope":"All clauses","extractionMode":"Local rules","materialityThreshold":70,"reviewer":"Morgan Bell"}]
+    },
+    {
+      "id": "risk-matrix", "title": "Contract Risk Matrix", "description": "Score legal, financial, operational, privacy, renewal, and compliance risks with an accountable reviewer.",
+      "fields": [{"key":"contractRef","label":"Contract Reference","type":"text","required":true},{"key":"riskScope","label":"Risk Scope","type":"select","required":true,"options":["Legal","Financial","Operational","Privacy","Renewal","Full matrix"]},{"key":"scoringMode","label":"Scoring Mode","type":"select","required":true,"options":["Local rubric","Manual assessment","Configured AI provider"]},{"key":"highRiskThreshold","label":"High-Risk Threshold","type":"number","required":true},{"key":"riskOwner","label":"Risk Owner","type":"text","required":true}],
+      "states": ["configured","scoring","review","approved","rework"],
+      "transitions": [{"id":"score","label":"Score Contract","from":["configured","rework"],"to":"scoring"},{"id":"review","label":"Review Matrix","from":["scoring"],"to":"review"},{"id":"approve","label":"Approve Matrix","from":["review"],"to":"approved"},{"id":"rework","label":"Request Rework","from":["review"],"to":"rework"}],
+      "seeds": [{"id":"risk-matrix-1001","state":"configured","contractRef":"CTR-2026-044","riskScope":"Full matrix","scoringMode":"Local rubric","highRiskThreshold":75,"riskOwner":"Taylor Grant"}]
+    },
+    {
+      "id": "redline-suggestions", "title": "Redline Suggestion Approval", "description": "Draft alternative language, fallback positions, and negotiation rationale without applying changes until counsel approves.",
+      "fields": [{"key":"clauseRef","label":"Clause Reference","type":"text","required":true},{"key":"currentLanguage","label":"Current Language","type":"textarea","required":true},{"key":"targetPosition","label":"Target Position","type":"textarea","required":true},{"key":"generationMode","label":"Drafting Mode","type":"select","required":true,"options":["Local playbook","Manual draft","Configured AI provider"]},{"key":"approver","label":"Counsel Approver","type":"text","required":true}],
+      "states": ["requested","drafted","counsel-review","approved","rejected","exported"],
+      "transitions": [{"id":"draft","label":"Draft Redline","from":["requested","rejected"],"to":"drafted"},{"id":"review","label":"Submit to Counsel","from":["drafted"],"to":"counsel-review"},{"id":"approve","label":"Approve Language","from":["counsel-review"],"to":"approved"},{"id":"reject","label":"Reject Language","from":["counsel-review"],"to":"rejected"},{"id":"export","label":"Export Redline","from":["approved"],"to":"exported"}],
+      "seeds": [{"id":"redline-1001","state":"requested","clauseRef":"CTR-2026-044-SEC8.2","currentLanguage":"Customer indemnifies provider for all third-party claims.","targetPosition":"Mutual, fault-based indemnity with a defined claims process.","generationMode":"Local playbook","approver":"Alex Monroe"}]
+    },
+    {
+      "id": "diligence-checklist", "title": "Diligence Checklist", "description": "Track diligence requests, owners, source documents, exceptions, due dates, and reviewer signoff.",
+      "fields": [{"key":"dealRef","label":"Deal Reference","type":"text","required":true},{"key":"request","label":"Diligence Request","type":"textarea","required":true},{"key":"owner","label":"Item Owner","type":"text","required":true},{"key":"dueDate","label":"Due Date","type":"date","required":true},{"key":"sourceDocument","label":"Source Document","type":"text","required":true}],
+      "states": ["open","in-progress","submitted","exception","signed-off"],
+      "transitions": [{"id":"start","label":"Start Item","from":["open","exception"],"to":"in-progress"},{"id":"submit","label":"Submit Evidence","from":["in-progress"],"to":"submitted"},{"id":"exception","label":"Record Exception","from":["submitted"],"to":"exception"},{"id":"signoff","label":"Reviewer Signoff","from":["submitted"],"to":"signed-off"}],
+      "seeds": [{"id":"diligence-1001","state":"open","dealRef":"DEAL-2026-019","request":"Provide the current privacy policy and latest security assessment.","owner":"Dana Scott","dueDate":"2026-07-22","sourceDocument":"Evidence room / Security"}]
+    },
+    {
+      "id": "obligation-tracker", "title": "Contract Obligation Tracking", "description": "Assign obligations, due dates, recurring requirements, evidence, and escalation paths.",
+      "fields": [{"key":"contractRef","label":"Contract Reference","type":"text","required":true},{"key":"obligation","label":"Obligation","type":"textarea","required":true},{"key":"owner","label":"Obligation Owner","type":"text","required":true},{"key":"dueDate","label":"Next Due Date","type":"date","required":true},{"key":"recurrence","label":"Recurrence","type":"select","required":true,"options":["One-time","Monthly","Quarterly","Annual","Event-driven"]}],
+      "states": ["scheduled","due","evidence-submitted","verified","overdue","escalated"],
+      "transitions": [{"id":"due","label":"Mark Due","from":["scheduled"],"to":"due"},{"id":"submit","label":"Submit Evidence","from":["due","overdue"],"to":"evidence-submitted"},{"id":"verify","label":"Verify Completion","from":["evidence-submitted"],"to":"verified"},{"id":"overdue","label":"Mark Overdue","from":["due"],"to":"overdue"},{"id":"escalate","label":"Escalate Obligation","from":["overdue"],"to":"escalated"}],
+      "seeds": [{"id":"obligation-1001","state":"scheduled","contractRef":"CTR-2026-044","obligation":"Deliver quarterly uptime and incident report.","owner":"Vendor Management","dueDate":"2026-09-30","recurrence":"Quarterly"}]
+    },
+    {
+      "id": "deal-room-qa", "title": "Deal Room Q&A", "description": "Route questions to owners, cite evidence, approve answers, and preserve an exportable Q&A record.",
+      "fields": [{"key":"dealRef","label":"Deal Reference","type":"text","required":true},{"key":"question","label":"Question","type":"textarea","required":true},{"key":"requester","label":"Requester","type":"text","required":true},{"key":"answerOwner","label":"Answer Owner","type":"text","required":true},{"key":"evidenceReferences","label":"Evidence References","type":"textarea","required":true}],
+      "states": ["submitted","routed","draft-answer","approval","answered","returned"],
+      "transitions": [{"id":"route","label":"Route Question","from":["submitted"],"to":"routed"},{"id":"draft","label":"Draft Answer","from":["routed","returned"],"to":"draft-answer"},{"id":"review","label":"Request Approval","from":["draft-answer"],"to":"approval"},{"id":"approve","label":"Publish Answer","from":["approval"],"to":"answered"},{"id":"return","label":"Return Answer","from":["approval"],"to":"returned"}],
+      "seeds": [{"id":"question-1001","state":"submitted","dealRef":"DEAL-2026-019","question":"Which customer-data subprocessors are currently authorized?","requester":"Buyer Privacy Counsel","answerOwner":"Privacy Lead","evidenceReferences":"Diligence index items PRIV-03 and PRIV-07"}]
+    },
+    {
+      "id": "legal-summary-export", "title": "Exportable Legal Summary", "description": "Generate a reviewable executive summary of red flags, obligations, renewal risks, and diligence exceptions.",
+      "fields": [{"key":"matterRef","label":"Matter Reference","type":"text","required":true},{"key":"summaryScope","label":"Summary Scope","type":"select","required":true,"options":["Contract","Deal","Portfolio"]},{"key":"format","label":"Export Format","type":"select","required":true,"options":["PDF","DOCX","CSV"]},{"key":"requestedBy","label":"Requested By","type":"text","required":true},{"key":"deliveryMethod","label":"Delivery Method","type":"select","required":true,"options":["Local download","Manual transfer","Configured repository"]}],
+      "states": ["queued","generating","legal-review","approved","exported","failed"],
+      "transitions": [{"id":"generate","label":"Generate Summary","from":["queued","failed"],"to":"generating"},{"id":"review","label":"Start Legal Review","from":["generating"],"to":"legal-review"},{"id":"approve","label":"Approve Summary","from":["legal-review"],"to":"approved"},{"id":"export","label":"Export Summary","from":["approved"],"to":"exported"},{"id":"fail","label":"Record Failure","from":["generating"],"to":"failed"}],
+      "seeds": [{"id":"summary-job-1001","state":"queued","matterRef":"DEAL-2026-019","summaryScope":"Deal","format":"PDF","requestedBy":"Transaction Counsel","deliveryMethod":"Local download"}]
+    }
+  ],
+  "resources": [
+    {"name":"contract_upload_batches","type":"table","workflowId":"contract-upload"},{"name":"contract_file_extractions","type":"table","workflowId":"contract-upload"},
+    {"name":"clause_extractions","type":"table","workflowId":"clause-extraction"},{"name":"clause_extraction_findings","type":"table","workflowId":"clause-extraction"},
+    {"name":"contract_risk_matrices","type":"table","workflowId":"risk-matrix"},{"name":"risk_matrix_factors","type":"table","workflowId":"risk-matrix"},
+    {"name":"redline_suggestions","type":"table","workflowId":"redline-suggestions"},{"name":"redline_versions","type":"table","workflowId":"redline-suggestions"},
+    {"name":"diligence_checklists","type":"table","workflowId":"diligence-checklist"},{"name":"diligence_items","type":"table","workflowId":"diligence-checklist"},{"name":"diligence_exceptions","type":"table","workflowId":"diligence-checklist"},
+    {"name":"obligation_events","type":"table","workflowId":"obligation-tracker"},{"name":"obligation_evidence","type":"table","workflowId":"obligation-tracker"},
+    {"name":"deal_room_questions","type":"table","workflowId":"deal-room-qa"},{"name":"deal_room_answers","type":"table","workflowId":"deal-room-qa"},{"name":"deal_room_references","type":"table","workflowId":"deal-room-qa"},
+    {"name":"legal_summary_exports","type":"table","workflowId":"legal-summary-export"},{"name":"summary_generation_jobs","type":"table","workflowId":"legal-summary-export"}
+  ]
+}
