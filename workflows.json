@@ -96,8 +96,8 @@
         {
           "id": "contract-upload-001",
           "state": "draft",
-          "batchRef": "CTR-BATCH-0713 — North Region — North Region",
-          "contractName": "Northstar SaaS Master Agreement — North Region — North Region",
+          "batchRef": "CTR-BATCH-0713 — North Region — North Region — North Region — North Region — North Region",
+          "contractName": "Northstar SaaS Master Agreement — North Region — North Region — North Region — North Region — North Region",
           "fileType": "Contract",
           "source": "Local upload",
           "matterOwner": "Avery Morgan"
@@ -105,8 +105,8 @@
         {
           "id": "contract-upload-002",
           "state": "draft",
-          "batchRef": "CTR-BATCH-0713 — Enterprise Account — Enterprise Account",
-          "contractName": "Northstar SaaS Master Agreement — Enterprise Account — Enterprise Account",
+          "batchRef": "CTR-BATCH-0713 — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
+          "contractName": "Northstar SaaS Master Agreement — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "fileType": "Amendment",
           "source": "Manual record",
           "matterOwner": "Jordan Lee"
@@ -114,8 +114,8 @@
         {
           "id": "contract-upload-003",
           "state": "draft",
-          "batchRef": "CTR-BATCH-0713 — Quarterly Cycle — Quarterly Cycle",
-          "contractName": "Northstar SaaS Master Agreement — Quarterly Cycle — Quarterly Cycle",
+          "batchRef": "CTR-BATCH-0713 — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
+          "contractName": "Northstar SaaS Master Agreement — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "fileType": "Schedule",
           "source": "Configured repository",
           "matterOwner": "Taylor Brooks"
@@ -123,8 +123,8 @@
         {
           "id": "contract-upload-004",
           "state": "draft",
-          "batchRef": "CTR-BATCH-0713 — Priority Queue — Priority Queue",
-          "contractName": "Northstar SaaS Master Agreement — Priority Queue — Priority Queue",
+          "batchRef": "CTR-BATCH-0713 — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
+          "contractName": "Northstar SaaS Master Agreement — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "fileType": "Exhibit",
           "source": "Local upload",
           "matterOwner": "Morgan Chen"
@@ -132,8 +132,8 @@
         {
           "id": "contract-upload-005",
           "state": "draft",
-          "batchRef": "CTR-BATCH-0713 — Operations Review — Operations Review",
-          "contractName": "Northstar SaaS Master Agreement — Operations Review — Operations Review",
+          "batchRef": "CTR-BATCH-0713 — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
+          "contractName": "Northstar SaaS Master Agreement — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "fileType": "Diligence file",
           "source": "Manual record",
           "matterOwner": "Riley Patel"
@@ -141,8 +141,8 @@
         {
           "id": "contract-upload-006",
           "state": "draft",
-          "batchRef": "CTR-BATCH-0713 — Customer Request — Customer Request",
-          "contractName": "Northstar SaaS Master Agreement — Customer Request — Customer Request",
+          "batchRef": "CTR-BATCH-0713 — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
+          "contractName": "Northstar SaaS Master Agreement — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "fileType": "Contract",
           "source": "Configured repository",
           "matterOwner": "Casey Nguyen"
@@ -150,8 +150,8 @@
         {
           "id": "contract-upload-007",
           "state": "draft",
-          "batchRef": "CTR-BATCH-0713 — Compliance Check — Compliance Check",
-          "contractName": "Northstar SaaS Master Agreement — Compliance Check — Compliance Check",
+          "batchRef": "CTR-BATCH-0713 — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
+          "contractName": "Northstar SaaS Master Agreement — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "fileType": "Amendment",
           "source": "Local upload",
           "matterOwner": "Cameron Diaz"
@@ -159,8 +159,8 @@
         {
           "id": "contract-upload-008",
           "state": "draft",
-          "batchRef": "CTR-BATCH-0713 — Service Window — Service Window",
-          "contractName": "Northstar SaaS Master Agreement — Service Window — Service Window",
+          "batchRef": "CTR-BATCH-0713 — Service Window — Service Window — Service Window — Service Window — Service Window",
+          "contractName": "Northstar SaaS Master Agreement — Service Window — Service Window — Service Window — Service Window — Service Window",
           "fileType": "Schedule",
           "source": "Manual record",
           "matterOwner": "Drew Wilson"
@@ -168,8 +168,8 @@
         {
           "id": "contract-upload-009",
           "state": "draft",
-          "batchRef": "CTR-BATCH-0713 — Quality Sample — Quality Sample",
-          "contractName": "Northstar SaaS Master Agreement — Quality Sample — Quality Sample",
+          "batchRef": "CTR-BATCH-0713 — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
+          "contractName": "Northstar SaaS Master Agreement — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "fileType": "Exhibit",
           "source": "Configured repository",
           "matterOwner": "Emerson Clark"
@@ -177,8 +177,8 @@
         {
           "id": "contract-upload-010",
           "state": "draft",
-          "batchRef": "CTR-BATCH-0713 — Management Review — Management Review",
-          "contractName": "Northstar SaaS Master Agreement — Management Review — Management Review",
+          "batchRef": "CTR-BATCH-0713 — Management Review — Management Review — Management Review — Management Review — Management Review",
+          "contractName": "Northstar SaaS Master Agreement — Management Review — Management Review — Management Review — Management Review — Management Review",
           "fileType": "Diligence file",
           "source": "Local upload",
           "matterOwner": "Hayden Kim"
@@ -186,8 +186,8 @@
         {
           "id": "contract-upload-011",
           "state": "draft",
-          "batchRef": "CTR-BATCH-0713 — Exception Follow-up — Exception Follow-up",
-          "contractName": "Northstar SaaS Master Agreement — Exception Follow-up — Exception Follow-up",
+          "batchRef": "CTR-BATCH-0713 — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
+          "contractName": "Northstar SaaS Master Agreement — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "fileType": "Contract",
           "source": "Manual record",
           "matterOwner": "Jamie Rivera"
@@ -195,8 +195,8 @@
         {
           "id": "contract-upload-012",
           "state": "draft",
-          "batchRef": "CTR-BATCH-0713 — Evidence Package — Evidence Package",
-          "contractName": "Northstar SaaS Master Agreement — Evidence Package — Evidence Package",
+          "batchRef": "CTR-BATCH-0713 — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
+          "contractName": "Northstar SaaS Master Agreement — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "fileType": "Amendment",
           "source": "Configured repository",
           "matterOwner": "Kai Thompson"
@@ -204,8 +204,8 @@
         {
           "id": "contract-upload-013",
           "state": "draft",
-          "batchRef": "CTR-BATCH-0713 — Planning Cycle — Planning Cycle",
-          "contractName": "Northstar SaaS Master Agreement — Planning Cycle — Planning Cycle",
+          "batchRef": "CTR-BATCH-0713 — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
+          "contractName": "Northstar SaaS Master Agreement — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "fileType": "Schedule",
           "source": "Local upload",
           "matterOwner": "Logan Shah"
@@ -213,8 +213,8 @@
         {
           "id": "contract-upload-014",
           "state": "draft",
-          "batchRef": "CTR-BATCH-0713 — Performance Review — Performance Review",
-          "contractName": "Northstar SaaS Master Agreement — Performance Review — Performance Review",
+          "batchRef": "CTR-BATCH-0713 — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
+          "contractName": "Northstar SaaS Master Agreement — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "fileType": "Exhibit",
           "source": "Manual record",
           "matterOwner": "Parker Evans"
@@ -222,8 +222,8 @@
         {
           "id": "contract-upload-015",
           "state": "draft",
-          "batchRef": "CTR-BATCH-0713 — Final Verification — Final Verification",
-          "contractName": "Northstar SaaS Master Agreement — Final Verification — Final Verification",
+          "batchRef": "CTR-BATCH-0713 — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
+          "contractName": "Northstar SaaS Master Agreement — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "fileType": "Diligence file",
           "source": "Configured repository",
           "matterOwner": "Quinn Murphy"
@@ -334,137 +334,137 @@
         {
           "id": "clause-extraction-001",
           "state": "queued",
-          "contractRef": "CTR-2026-044 — North Region — North Region",
+          "contractRef": "CTR-2026-044 — North Region — North Region — North Region — North Region — North Region",
           "clauseScope": "All clauses",
           "extractionMode": "Local rules",
           "materialityThreshold": 70.0,
-          "reviewer": "Morgan Bell — North Region — North Region"
+          "reviewer": "Morgan Bell — North Region — North Region — North Region — North Region — North Region"
         },
         {
           "id": "clause-extraction-002",
           "state": "queued",
-          "contractRef": "CTR-2026-044 — Enterprise Account — Enterprise Account",
+          "contractRef": "CTR-2026-044 — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "clauseScope": "Liability",
           "extractionMode": "Manual review",
-          "materialityThreshold": 72.0,
-          "reviewer": "Morgan Bell — Enterprise Account — Enterprise Account"
+          "materialityThreshold": 75.0,
+          "reviewer": "Morgan Bell — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "clause-extraction-003",
           "state": "queued",
-          "contractRef": "CTR-2026-044 — Quarterly Cycle — Quarterly Cycle",
+          "contractRef": "CTR-2026-044 — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "clauseScope": "Privacy",
           "extractionMode": "Configured AI provider",
-          "materialityThreshold": 74.0,
-          "reviewer": "Morgan Bell — Quarterly Cycle — Quarterly Cycle"
+          "materialityThreshold": 80.0,
+          "reviewer": "Morgan Bell — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "clause-extraction-004",
           "state": "queued",
-          "contractRef": "CTR-2026-044 — Priority Queue — Priority Queue",
+          "contractRef": "CTR-2026-044 — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "clauseScope": "Termination",
           "extractionMode": "Local rules",
-          "materialityThreshold": 76.0,
-          "reviewer": "Morgan Bell — Priority Queue — Priority Queue"
+          "materialityThreshold": 85.0,
+          "reviewer": "Morgan Bell — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "clause-extraction-005",
           "state": "queued",
-          "contractRef": "CTR-2026-044 — Operations Review — Operations Review",
+          "contractRef": "CTR-2026-044 — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "clauseScope": "Renewal",
           "extractionMode": "Manual review",
-          "materialityThreshold": 78.0,
-          "reviewer": "Morgan Bell — Operations Review — Operations Review"
+          "materialityThreshold": 90.0,
+          "reviewer": "Morgan Bell — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "clause-extraction-006",
           "state": "queued",
-          "contractRef": "CTR-2026-044 — Customer Request — Customer Request",
+          "contractRef": "CTR-2026-044 — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "clauseScope": "Commercial",
           "extractionMode": "Configured AI provider",
-          "materialityThreshold": 80.0,
-          "reviewer": "Morgan Bell — Customer Request — Customer Request"
+          "materialityThreshold": 95.0,
+          "reviewer": "Morgan Bell — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "clause-extraction-007",
           "state": "queued",
-          "contractRef": "CTR-2026-044 — Compliance Check — Compliance Check",
+          "contractRef": "CTR-2026-044 — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "clauseScope": "All clauses",
           "extractionMode": "Local rules",
-          "materialityThreshold": 82.0,
-          "reviewer": "Morgan Bell — Compliance Check — Compliance Check"
+          "materialityThreshold": 100.0,
+          "reviewer": "Morgan Bell — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "clause-extraction-008",
           "state": "queued",
-          "contractRef": "CTR-2026-044 — Service Window — Service Window",
+          "contractRef": "CTR-2026-044 — Service Window — Service Window — Service Window — Service Window — Service Window",
           "clauseScope": "Liability",
           "extractionMode": "Manual review",
-          "materialityThreshold": 84.0,
-          "reviewer": "Morgan Bell — Service Window — Service Window"
+          "materialityThreshold": 105.0,
+          "reviewer": "Morgan Bell — Service Window — Service Window — Service Window — Service Window — Service Window"
         },
         {
           "id": "clause-extraction-009",
           "state": "queued",
-          "contractRef": "CTR-2026-044 — Quality Sample — Quality Sample",
+          "contractRef": "CTR-2026-044 — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "clauseScope": "Privacy",
           "extractionMode": "Configured AI provider",
-          "materialityThreshold": 86.0,
-          "reviewer": "Morgan Bell — Quality Sample — Quality Sample"
+          "materialityThreshold": 110.0,
+          "reviewer": "Morgan Bell — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "clause-extraction-010",
           "state": "queued",
-          "contractRef": "CTR-2026-044 — Management Review — Management Review",
+          "contractRef": "CTR-2026-044 — Management Review — Management Review — Management Review — Management Review — Management Review",
           "clauseScope": "Termination",
           "extractionMode": "Local rules",
-          "materialityThreshold": 88.0,
-          "reviewer": "Morgan Bell — Management Review — Management Review"
+          "materialityThreshold": 115.0,
+          "reviewer": "Morgan Bell — Management Review — Management Review — Management Review — Management Review — Management Review"
         },
         {
           "id": "clause-extraction-011",
           "state": "queued",
-          "contractRef": "CTR-2026-044 — Exception Follow-up — Exception Follow-up",
+          "contractRef": "CTR-2026-044 — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "clauseScope": "Renewal",
           "extractionMode": "Manual review",
-          "materialityThreshold": 90.0,
-          "reviewer": "Morgan Bell — Exception Follow-up — Exception Follow-up"
+          "materialityThreshold": 120.0,
+          "reviewer": "Morgan Bell — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "clause-extraction-012",
           "state": "queued",
-          "contractRef": "CTR-2026-044 — Evidence Package — Evidence Package",
+          "contractRef": "CTR-2026-044 — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "clauseScope": "Commercial",
           "extractionMode": "Configured AI provider",
-          "materialityThreshold": 92.0,
-          "reviewer": "Morgan Bell — Evidence Package — Evidence Package"
+          "materialityThreshold": 125.0,
+          "reviewer": "Morgan Bell — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "clause-extraction-013",
           "state": "queued",
-          "contractRef": "CTR-2026-044 — Planning Cycle — Planning Cycle",
+          "contractRef": "CTR-2026-044 — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "clauseScope": "All clauses",
           "extractionMode": "Local rules",
-          "materialityThreshold": 94.0,
-          "reviewer": "Morgan Bell — Planning Cycle — Planning Cycle"
+          "materialityThreshold": 130.0,
+          "reviewer": "Morgan Bell — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "clause-extraction-014",
           "state": "queued",
-          "contractRef": "CTR-2026-044 — Performance Review — Performance Review",
+          "contractRef": "CTR-2026-044 — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "clauseScope": "Liability",
           "extractionMode": "Manual review",
-          "materialityThreshold": 96.0,
-          "reviewer": "Morgan Bell — Performance Review — Performance Review"
+          "materialityThreshold": 135.0,
+          "reviewer": "Morgan Bell — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "clause-extraction-015",
           "state": "queued",
-          "contractRef": "CTR-2026-044 — Final Verification — Final Verification",
+          "contractRef": "CTR-2026-044 — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "clauseScope": "Privacy",
           "extractionMode": "Configured AI provider",
-          "materialityThreshold": 98.0,
-          "reviewer": "Morgan Bell — Final Verification — Final Verification"
+          "materialityThreshold": 140.0,
+          "reviewer": "Morgan Bell — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -563,7 +563,7 @@
         {
           "id": "risk-matrix-001",
           "state": "configured",
-          "contractRef": "CTR-2026-044 — North Region — North Region",
+          "contractRef": "CTR-2026-044 — North Region — North Region — North Region — North Region — North Region",
           "riskScope": "Legal",
           "scoringMode": "Local rubric",
           "highRiskThreshold": 75.0,
@@ -572,127 +572,127 @@
         {
           "id": "risk-matrix-002",
           "state": "configured",
-          "contractRef": "CTR-2026-044 — Enterprise Account — Enterprise Account",
+          "contractRef": "CTR-2026-044 — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "riskScope": "Financial",
           "scoringMode": "Manual assessment",
-          "highRiskThreshold": 77.0,
+          "highRiskThreshold": 80.0,
           "riskOwner": "Jordan Lee"
         },
         {
           "id": "risk-matrix-003",
           "state": "configured",
-          "contractRef": "CTR-2026-044 — Quarterly Cycle — Quarterly Cycle",
+          "contractRef": "CTR-2026-044 — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "riskScope": "Operational",
           "scoringMode": "Configured AI provider",
-          "highRiskThreshold": 79.0,
+          "highRiskThreshold": 85.0,
           "riskOwner": "Taylor Brooks"
         },
         {
           "id": "risk-matrix-004",
           "state": "configured",
-          "contractRef": "CTR-2026-044 — Priority Queue — Priority Queue",
+          "contractRef": "CTR-2026-044 — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "riskScope": "Privacy",
           "scoringMode": "Local rubric",
-          "highRiskThreshold": 81.0,
+          "highRiskThreshold": 90.0,
           "riskOwner": "Morgan Chen"
         },
         {
           "id": "risk-matrix-005",
           "state": "configured",
-          "contractRef": "CTR-2026-044 — Operations Review — Operations Review",
+          "contractRef": "CTR-2026-044 — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "riskScope": "Renewal",
           "scoringMode": "Manual assessment",
-          "highRiskThreshold": 83.0,
+          "highRiskThreshold": 95.0,
           "riskOwner": "Riley Patel"
         },
         {
           "id": "risk-matrix-006",
           "state": "configured",
-          "contractRef": "CTR-2026-044 — Customer Request — Customer Request",
+          "contractRef": "CTR-2026-044 — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "riskScope": "Full matrix",
           "scoringMode": "Configured AI provider",
-          "highRiskThreshold": 85.0,
+          "highRiskThreshold": 100.0,
           "riskOwner": "Casey Nguyen"
         },
         {
           "id": "risk-matrix-007",
           "state": "configured",
-          "contractRef": "CTR-2026-044 — Compliance Check — Compliance Check",
+          "contractRef": "CTR-2026-044 — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "riskScope": "Legal",
           "scoringMode": "Local rubric",
-          "highRiskThreshold": 87.0,
+          "highRiskThreshold": 105.0,
           "riskOwner": "Cameron Diaz"
         },
         {
           "id": "risk-matrix-008",
           "state": "configured",
-          "contractRef": "CTR-2026-044 — Service Window — Service Window",
+          "contractRef": "CTR-2026-044 — Service Window — Service Window — Service Window — Service Window — Service Window",
           "riskScope": "Financial",
           "scoringMode": "Manual assessment",
-          "highRiskThreshold": 89.0,
+          "highRiskThreshold": 110.0,
           "riskOwner": "Drew Wilson"
         },
         {
           "id": "risk-matrix-009",
           "state": "configured",
-          "contractRef": "CTR-2026-044 — Quality Sample — Quality Sample",
+          "contractRef": "CTR-2026-044 — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "riskScope": "Operational",
           "scoringMode": "Configured AI provider",
-          "highRiskThreshold": 91.0,
+          "highRiskThreshold": 115.0,
           "riskOwner": "Emerson Clark"
         },
         {
           "id": "risk-matrix-010",
           "state": "configured",
-          "contractRef": "CTR-2026-044 — Management Review — Management Review",
+          "contractRef": "CTR-2026-044 — Management Review — Management Review — Management Review — Management Review — Management Review",
           "riskScope": "Privacy",
           "scoringMode": "Local rubric",
-          "highRiskThreshold": 93.0,
+          "highRiskThreshold": 120.0,
           "riskOwner": "Hayden Kim"
         },
         {
           "id": "risk-matrix-011",
           "state": "configured",
-          "contractRef": "CTR-2026-044 — Exception Follow-up — Exception Follow-up",
+          "contractRef": "CTR-2026-044 — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "riskScope": "Renewal",
           "scoringMode": "Manual assessment",
-          "highRiskThreshold": 95.0,
+          "highRiskThreshold": 125.0,
           "riskOwner": "Jamie Rivera"
         },
         {
           "id": "risk-matrix-012",
           "state": "configured",
-          "contractRef": "CTR-2026-044 — Evidence Package — Evidence Package",
+          "contractRef": "CTR-2026-044 — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "riskScope": "Full matrix",
           "scoringMode": "Configured AI provider",
-          "highRiskThreshold": 97.0,
+          "highRiskThreshold": 130.0,
           "riskOwner": "Kai Thompson"
         },
         {
           "id": "risk-matrix-013",
           "state": "configured",
-          "contractRef": "CTR-2026-044 — Planning Cycle — Planning Cycle",
+          "contractRef": "CTR-2026-044 — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "riskScope": "Legal",
           "scoringMode": "Local rubric",
-          "highRiskThreshold": 99.0,
+          "highRiskThreshold": 135.0,
           "riskOwner": "Logan Shah"
         },
         {
           "id": "risk-matrix-014",
           "state": "configured",
-          "contractRef": "CTR-2026-044 — Performance Review — Performance Review",
+          "contractRef": "CTR-2026-044 — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "riskScope": "Financial",
           "scoringMode": "Manual assessment",
-          "highRiskThreshold": 101.0,
+          "highRiskThreshold": 140.0,
           "riskOwner": "Parker Evans"
         },
         {
           "id": "risk-matrix-015",
           "state": "configured",
-          "contractRef": "CTR-2026-044 — Final Verification — Final Verification",
+          "contractRef": "CTR-2026-044 — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "riskScope": "Operational",
           "scoringMode": "Configured AI provider",
-          "highRiskThreshold": 103.0,
+          "highRiskThreshold": 145.0,
           "riskOwner": "Quinn Murphy"
         }
       ]
@@ -793,137 +793,137 @@
         {
           "id": "redline-suggestions-001",
           "state": "requested",
-          "clauseRef": "CTR-2026-044-SEC8.2 — North Region — North Region",
-          "currentLanguage": "Customer indemnifies provider for all third-party claims. — North Region — North Region",
-          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — North Region — North Region",
+          "clauseRef": "CTR-2026-044-SEC8.2 — North Region — North Region — North Region — North Region — North Region",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — North Region — North Region — North Region — North Region — North Region",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — North Region — North Region — North Region — North Region — North Region",
           "generationMode": "Local playbook",
-          "approver": "Alex Monroe — North Region — North Region"
+          "approver": "Alex Monroe — North Region — North Region — North Region — North Region — North Region"
         },
         {
           "id": "redline-suggestions-002",
           "state": "requested",
-          "clauseRef": "CTR-2026-044-SEC8.2 — Enterprise Account — Enterprise Account",
-          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Enterprise Account — Enterprise Account",
-          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Enterprise Account — Enterprise Account",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "generationMode": "Manual draft",
-          "approver": "Alex Monroe — Enterprise Account — Enterprise Account"
+          "approver": "Alex Monroe — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "redline-suggestions-003",
           "state": "requested",
-          "clauseRef": "CTR-2026-044-SEC8.2 — Quarterly Cycle — Quarterly Cycle",
-          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Quarterly Cycle — Quarterly Cycle",
-          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Quarterly Cycle — Quarterly Cycle",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "generationMode": "Configured AI provider",
-          "approver": "Alex Monroe — Quarterly Cycle — Quarterly Cycle"
+          "approver": "Alex Monroe — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "redline-suggestions-004",
           "state": "requested",
-          "clauseRef": "CTR-2026-044-SEC8.2 — Priority Queue — Priority Queue",
-          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Priority Queue — Priority Queue",
-          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Priority Queue — Priority Queue",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "generationMode": "Local playbook",
-          "approver": "Alex Monroe — Priority Queue — Priority Queue"
+          "approver": "Alex Monroe — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "redline-suggestions-005",
           "state": "requested",
-          "clauseRef": "CTR-2026-044-SEC8.2 — Operations Review — Operations Review",
-          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Operations Review — Operations Review",
-          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Operations Review — Operations Review",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "generationMode": "Manual draft",
-          "approver": "Alex Monroe — Operations Review — Operations Review"
+          "approver": "Alex Monroe — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "redline-suggestions-006",
           "state": "requested",
-          "clauseRef": "CTR-2026-044-SEC8.2 — Customer Request — Customer Request",
-          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Customer Request — Customer Request",
-          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Customer Request — Customer Request",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "generationMode": "Configured AI provider",
-          "approver": "Alex Monroe — Customer Request — Customer Request"
+          "approver": "Alex Monroe — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "redline-suggestions-007",
           "state": "requested",
-          "clauseRef": "CTR-2026-044-SEC8.2 — Compliance Check — Compliance Check",
-          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Compliance Check — Compliance Check",
-          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Compliance Check — Compliance Check",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "generationMode": "Local playbook",
-          "approver": "Alex Monroe — Compliance Check — Compliance Check"
+          "approver": "Alex Monroe — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "redline-suggestions-008",
           "state": "requested",
-          "clauseRef": "CTR-2026-044-SEC8.2 — Service Window — Service Window",
-          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Service Window — Service Window",
-          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Service Window — Service Window",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Service Window — Service Window — Service Window — Service Window — Service Window",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Service Window — Service Window — Service Window — Service Window — Service Window",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Service Window — Service Window — Service Window — Service Window — Service Window",
           "generationMode": "Manual draft",
-          "approver": "Alex Monroe — Service Window — Service Window"
+          "approver": "Alex Monroe — Service Window — Service Window — Service Window — Service Window — Service Window"
         },
         {
           "id": "redline-suggestions-009",
           "state": "requested",
-          "clauseRef": "CTR-2026-044-SEC8.2 — Quality Sample — Quality Sample",
-          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Quality Sample — Quality Sample",
-          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Quality Sample — Quality Sample",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "generationMode": "Configured AI provider",
-          "approver": "Alex Monroe — Quality Sample — Quality Sample"
+          "approver": "Alex Monroe — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "redline-suggestions-010",
           "state": "requested",
-          "clauseRef": "CTR-2026-044-SEC8.2 — Management Review — Management Review",
-          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Management Review — Management Review",
-          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Management Review — Management Review",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Management Review — Management Review — Management Review — Management Review — Management Review",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Management Review — Management Review — Management Review — Management Review — Management Review",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Management Review — Management Review — Management Review — Management Review — Management Review",
           "generationMode": "Local playbook",
-          "approver": "Alex Monroe — Management Review — Management Review"
+          "approver": "Alex Monroe — Management Review — Management Review — Management Review — Management Review — Management Review"
         },
         {
           "id": "redline-suggestions-011",
           "state": "requested",
-          "clauseRef": "CTR-2026-044-SEC8.2 — Exception Follow-up — Exception Follow-up",
-          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Exception Follow-up — Exception Follow-up",
-          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Exception Follow-up — Exception Follow-up",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "generationMode": "Manual draft",
-          "approver": "Alex Monroe — Exception Follow-up — Exception Follow-up"
+          "approver": "Alex Monroe — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "redline-suggestions-012",
           "state": "requested",
-          "clauseRef": "CTR-2026-044-SEC8.2 — Evidence Package — Evidence Package",
-          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Evidence Package — Evidence Package",
-          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Evidence Package — Evidence Package",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "generationMode": "Configured AI provider",
-          "approver": "Alex Monroe — Evidence Package — Evidence Package"
+          "approver": "Alex Monroe — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "redline-suggestions-013",
           "state": "requested",
-          "clauseRef": "CTR-2026-044-SEC8.2 — Planning Cycle — Planning Cycle",
-          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Planning Cycle — Planning Cycle",
-          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Planning Cycle — Planning Cycle",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "generationMode": "Local playbook",
-          "approver": "Alex Monroe — Planning Cycle — Planning Cycle"
+          "approver": "Alex Monroe — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "redline-suggestions-014",
           "state": "requested",
-          "clauseRef": "CTR-2026-044-SEC8.2 — Performance Review — Performance Review",
-          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Performance Review — Performance Review",
-          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Performance Review — Performance Review",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "generationMode": "Manual draft",
-          "approver": "Alex Monroe — Performance Review — Performance Review"
+          "approver": "Alex Monroe — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "redline-suggestions-015",
           "state": "requested",
-          "clauseRef": "CTR-2026-044-SEC8.2 — Final Verification — Final Verification",
-          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Final Verification — Final Verification",
-          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Final Verification — Final Verification",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "generationMode": "Configured AI provider",
-          "approver": "Alex Monroe — Final Verification — Final Verification"
+          "approver": "Alex Monroe — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -1009,137 +1009,137 @@
         {
           "id": "diligence-checklist-001",
           "state": "open",
-          "dealRef": "DEAL-2026-019 — North Region — North Region",
-          "request": "Provide the current privacy policy and latest security assessment. — North Region — North Region",
+          "dealRef": "DEAL-2026-019 — North Region — North Region — North Region — North Region — North Region",
+          "request": "Provide the current privacy policy and latest security assessment. — North Region — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "dueDate": "2026-07-22",
-          "sourceDocument": "Evidence room / Security — North Region — North Region"
+          "sourceDocument": "Evidence room / Security — North Region — North Region — North Region — North Region — North Region"
         },
         {
           "id": "diligence-checklist-002",
           "state": "open",
-          "dealRef": "DEAL-2026-019 — Enterprise Account — Enterprise Account",
-          "request": "Provide the current privacy policy and latest security assessment. — Enterprise Account — Enterprise Account",
+          "dealRef": "DEAL-2026-019 — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
+          "request": "Provide the current privacy policy and latest security assessment. — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
-          "dueDate": "2026-07-24",
-          "sourceDocument": "Evidence room / Security — Enterprise Account — Enterprise Account"
+          "dueDate": "2026-07-27",
+          "sourceDocument": "Evidence room / Security — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "diligence-checklist-003",
           "state": "open",
-          "dealRef": "DEAL-2026-019 — Quarterly Cycle — Quarterly Cycle",
-          "request": "Provide the current privacy policy and latest security assessment. — Quarterly Cycle — Quarterly Cycle",
+          "dealRef": "DEAL-2026-019 — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
+          "request": "Provide the current privacy policy and latest security assessment. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
-          "dueDate": "2026-07-26",
-          "sourceDocument": "Evidence room / Security — Quarterly Cycle — Quarterly Cycle"
+          "dueDate": "2026-08-01",
+          "sourceDocument": "Evidence room / Security — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "diligence-checklist-004",
           "state": "open",
-          "dealRef": "DEAL-2026-019 — Priority Queue — Priority Queue",
-          "request": "Provide the current privacy policy and latest security assessment. — Priority Queue — Priority Queue",
+          "dealRef": "DEAL-2026-019 — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
+          "request": "Provide the current privacy policy and latest security assessment. — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
-          "dueDate": "2026-07-28",
-          "sourceDocument": "Evidence room / Security — Priority Queue — Priority Queue"
+          "dueDate": "2026-08-06",
+          "sourceDocument": "Evidence room / Security — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "diligence-checklist-005",
           "state": "open",
-          "dealRef": "DEAL-2026-019 — Operations Review — Operations Review",
-          "request": "Provide the current privacy policy and latest security assessment. — Operations Review — Operations Review",
+          "dealRef": "DEAL-2026-019 — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
+          "request": "Provide the current privacy policy and latest security assessment. — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
-          "dueDate": "2026-07-30",
-          "sourceDocument": "Evidence room / Security — Operations Review — Operations Review"
+          "dueDate": "2026-08-11",
+          "sourceDocument": "Evidence room / Security — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "diligence-checklist-006",
           "state": "open",
-          "dealRef": "DEAL-2026-019 — Customer Request — Customer Request",
-          "request": "Provide the current privacy policy and latest security assessment. — Customer Request — Customer Request",
+          "dealRef": "DEAL-2026-019 — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
+          "request": "Provide the current privacy policy and latest security assessment. — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
-          "dueDate": "2026-08-01",
-          "sourceDocument": "Evidence room / Security — Customer Request — Customer Request"
+          "dueDate": "2026-08-16",
+          "sourceDocument": "Evidence room / Security — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "diligence-checklist-007",
           "state": "open",
-          "dealRef": "DEAL-2026-019 — Compliance Check — Compliance Check",
-          "request": "Provide the current privacy policy and latest security assessment. — Compliance Check — Compliance Check",
+          "dealRef": "DEAL-2026-019 — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
+          "request": "Provide the current privacy policy and latest security assessment. — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
-          "dueDate": "2026-08-03",
-          "sourceDocument": "Evidence room / Security — Compliance Check — Compliance Check"
+          "dueDate": "2026-08-21",
+          "sourceDocument": "Evidence room / Security — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "diligence-checklist-008",
           "state": "open",
-          "dealRef": "DEAL-2026-019 — Service Window — Service Window",
-          "request": "Provide the current privacy policy and latest security assessment. — Service Window — Service Window",
+          "dealRef": "DEAL-2026-019 — Service Window — Service Window — Service Window — Service Window — Service Window",
+          "request": "Provide the current privacy policy and latest security assessment. — Service Window — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
-          "dueDate": "2026-08-05",
-          "sourceDocument": "Evidence room / Security — Service Window — Service Window"
+          "dueDate": "2026-08-26",
+          "sourceDocument": "Evidence room / Security — Service Window — Service Window — Service Window — Service Window — Service Window"
         },
         {
           "id": "diligence-checklist-009",
           "state": "open",
-          "dealRef": "DEAL-2026-019 — Quality Sample — Quality Sample",
-          "request": "Provide the current privacy policy and latest security assessment. — Quality Sample — Quality Sample",
+          "dealRef": "DEAL-2026-019 — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
+          "request": "Provide the current privacy policy and latest security assessment. — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
-          "dueDate": "2026-08-07",
-          "sourceDocument": "Evidence room / Security — Quality Sample — Quality Sample"
+          "dueDate": "2026-08-31",
+          "sourceDocument": "Evidence room / Security — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "diligence-checklist-010",
           "state": "open",
-          "dealRef": "DEAL-2026-019 — Management Review — Management Review",
-          "request": "Provide the current privacy policy and latest security assessment. — Management Review — Management Review",
+          "dealRef": "DEAL-2026-019 — Management Review — Management Review — Management Review — Management Review — Management Review",
+          "request": "Provide the current privacy policy and latest security assessment. — Management Review — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
-          "dueDate": "2026-08-09",
-          "sourceDocument": "Evidence room / Security — Management Review — Management Review"
+          "dueDate": "2026-09-05",
+          "sourceDocument": "Evidence room / Security — Management Review — Management Review — Management Review — Management Review — Management Review"
         },
         {
           "id": "diligence-checklist-011",
           "state": "open",
-          "dealRef": "DEAL-2026-019 — Exception Follow-up — Exception Follow-up",
-          "request": "Provide the current privacy policy and latest security assessment. — Exception Follow-up — Exception Follow-up",
+          "dealRef": "DEAL-2026-019 — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
+          "request": "Provide the current privacy policy and latest security assessment. — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
-          "dueDate": "2026-08-11",
-          "sourceDocument": "Evidence room / Security — Exception Follow-up — Exception Follow-up"
+          "dueDate": "2026-09-10",
+          "sourceDocument": "Evidence room / Security — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "diligence-checklist-012",
           "state": "open",
-          "dealRef": "DEAL-2026-019 — Evidence Package — Evidence Package",
-          "request": "Provide the current privacy policy and latest security assessment. — Evidence Package — Evidence Package",
+          "dealRef": "DEAL-2026-019 — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
+          "request": "Provide the current privacy policy and latest security assessment. — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
-          "dueDate": "2026-08-13",
-          "sourceDocument": "Evidence room / Security — Evidence Package — Evidence Package"
+          "dueDate": "2026-09-15",
+          "sourceDocument": "Evidence room / Security — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "diligence-checklist-013",
           "state": "open",
-          "dealRef": "DEAL-2026-019 — Planning Cycle — Planning Cycle",
-          "request": "Provide the current privacy policy and latest security assessment. — Planning Cycle — Planning Cycle",
+          "dealRef": "DEAL-2026-019 — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
+          "request": "Provide the current privacy policy and latest security assessment. — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
-          "dueDate": "2026-08-15",
-          "sourceDocument": "Evidence room / Security — Planning Cycle — Planning Cycle"
+          "dueDate": "2026-09-20",
+          "sourceDocument": "Evidence room / Security — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "diligence-checklist-014",
           "state": "open",
-          "dealRef": "DEAL-2026-019 — Performance Review — Performance Review",
-          "request": "Provide the current privacy policy and latest security assessment. — Performance Review — Performance Review",
+          "dealRef": "DEAL-2026-019 — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
+          "request": "Provide the current privacy policy and latest security assessment. — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
-          "dueDate": "2026-08-17",
-          "sourceDocument": "Evidence room / Security — Performance Review — Performance Review"
+          "dueDate": "2026-09-25",
+          "sourceDocument": "Evidence room / Security — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "diligence-checklist-015",
           "state": "open",
-          "dealRef": "DEAL-2026-019 — Final Verification — Final Verification",
-          "request": "Provide the current privacy policy and latest security assessment. — Final Verification — Final Verification",
+          "dealRef": "DEAL-2026-019 — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
+          "request": "Provide the current privacy policy and latest security assessment. — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
-          "dueDate": "2026-08-19",
-          "sourceDocument": "Evidence room / Security — Final Verification — Final Verification"
+          "dueDate": "2026-09-30",
+          "sourceDocument": "Evidence room / Security — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -1241,8 +1241,8 @@
         {
           "id": "obligation-tracker-001",
           "state": "scheduled",
-          "contractRef": "CTR-2026-044 — North Region — North Region",
-          "obligation": "Deliver quarterly uptime and incident report. — North Region — North Region",
+          "contractRef": "CTR-2026-044 — North Region — North Region — North Region — North Region — North Region",
+          "obligation": "Deliver quarterly uptime and incident report. — North Region — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "dueDate": "2026-09-30",
           "recurrence": "One-time"
@@ -1250,127 +1250,127 @@
         {
           "id": "obligation-tracker-002",
           "state": "scheduled",
-          "contractRef": "CTR-2026-044 — Enterprise Account — Enterprise Account",
-          "obligation": "Deliver quarterly uptime and incident report. — Enterprise Account — Enterprise Account",
+          "contractRef": "CTR-2026-044 — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
+          "obligation": "Deliver quarterly uptime and incident report. — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
-          "dueDate": "2026-10-02",
+          "dueDate": "2026-10-05",
           "recurrence": "Monthly"
         },
         {
           "id": "obligation-tracker-003",
           "state": "scheduled",
-          "contractRef": "CTR-2026-044 — Quarterly Cycle — Quarterly Cycle",
-          "obligation": "Deliver quarterly uptime and incident report. — Quarterly Cycle — Quarterly Cycle",
+          "contractRef": "CTR-2026-044 — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
+          "obligation": "Deliver quarterly uptime and incident report. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
-          "dueDate": "2026-10-04",
+          "dueDate": "2026-10-10",
           "recurrence": "Quarterly"
         },
         {
           "id": "obligation-tracker-004",
           "state": "scheduled",
-          "contractRef": "CTR-2026-044 — Priority Queue — Priority Queue",
-          "obligation": "Deliver quarterly uptime and incident report. — Priority Queue — Priority Queue",
+          "contractRef": "CTR-2026-044 — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
+          "obligation": "Deliver quarterly uptime and incident report. — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
-          "dueDate": "2026-10-06",
+          "dueDate": "2026-10-15",
           "recurrence": "Annual"
         },
         {
           "id": "obligation-tracker-005",
           "state": "scheduled",
-          "contractRef": "CTR-2026-044 — Operations Review — Operations Review",
-          "obligation": "Deliver quarterly uptime and incident report. — Operations Review — Operations Review",
+          "contractRef": "CTR-2026-044 — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
+          "obligation": "Deliver quarterly uptime and incident report. — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
-          "dueDate": "2026-10-08",
+          "dueDate": "2026-10-20",
           "recurrence": "Event-driven"
         },
         {
           "id": "obligation-tracker-006",
           "state": "scheduled",
-          "contractRef": "CTR-2026-044 — Customer Request — Customer Request",
-          "obligation": "Deliver quarterly uptime and incident report. — Customer Request — Customer Request",
+          "contractRef": "CTR-2026-044 — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
+          "obligation": "Deliver quarterly uptime and incident report. — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
-          "dueDate": "2026-10-10",
+          "dueDate": "2026-10-25",
           "recurrence": "One-time"
         },
         {
           "id": "obligation-tracker-007",
           "state": "scheduled",
-          "contractRef": "CTR-2026-044 — Compliance Check — Compliance Check",
-          "obligation": "Deliver quarterly uptime and incident report. — Compliance Check — Compliance Check",
+          "contractRef": "CTR-2026-044 — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
+          "obligation": "Deliver quarterly uptime and incident report. — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
-          "dueDate": "2026-10-12",
+          "dueDate": "2026-10-30",
           "recurrence": "Monthly"
         },
         {
           "id": "obligation-tracker-008",
           "state": "scheduled",
-          "contractRef": "CTR-2026-044 — Service Window — Service Window",
-          "obligation": "Deliver quarterly uptime and incident report. — Service Window — Service Window",
+          "contractRef": "CTR-2026-044 — Service Window — Service Window — Service Window — Service Window — Service Window",
+          "obligation": "Deliver quarterly uptime and incident report. — Service Window — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
-          "dueDate": "2026-10-14",
+          "dueDate": "2026-11-04",
           "recurrence": "Quarterly"
         },
         {
           "id": "obligation-tracker-009",
           "state": "scheduled",
-          "contractRef": "CTR-2026-044 — Quality Sample — Quality Sample",
-          "obligation": "Deliver quarterly uptime and incident report. — Quality Sample — Quality Sample",
+          "contractRef": "CTR-2026-044 — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
+          "obligation": "Deliver quarterly uptime and incident report. — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
-          "dueDate": "2026-10-16",
+          "dueDate": "2026-11-09",
           "recurrence": "Annual"
         },
         {
           "id": "obligation-tracker-010",
           "state": "scheduled",
-          "contractRef": "CTR-2026-044 — Management Review — Management Review",
-          "obligation": "Deliver quarterly uptime and incident report. — Management Review — Management Review",
+          "contractRef": "CTR-2026-044 — Management Review — Management Review — Management Review — Management Review — Management Review",
+          "obligation": "Deliver quarterly uptime and incident report. — Management Review — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
-          "dueDate": "2026-10-18",
+          "dueDate": "2026-11-14",
           "recurrence": "Event-driven"
         },
         {
           "id": "obligation-tracker-011",
           "state": "scheduled",
-          "contractRef": "CTR-2026-044 — Exception Follow-up — Exception Follow-up",
-          "obligation": "Deliver quarterly uptime and incident report. — Exception Follow-up — Exception Follow-up",
+          "contractRef": "CTR-2026-044 — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
+          "obligation": "Deliver quarterly uptime and incident report. — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
-          "dueDate": "2026-10-20",
+          "dueDate": "2026-11-19",
           "recurrence": "One-time"
         },
         {
           "id": "obligation-tracker-012",
           "state": "scheduled",
-          "contractRef": "CTR-2026-044 — Evidence Package — Evidence Package",
-          "obligation": "Deliver quarterly uptime and incident report. — Evidence Package — Evidence Package",
+          "contractRef": "CTR-2026-044 — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
+          "obligation": "Deliver quarterly uptime and incident report. — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
-          "dueDate": "2026-10-22",
+          "dueDate": "2026-11-24",
           "recurrence": "Monthly"
         },
         {
           "id": "obligation-tracker-013",
           "state": "scheduled",
-          "contractRef": "CTR-2026-044 — Planning Cycle — Planning Cycle",
-          "obligation": "Deliver quarterly uptime and incident report. — Planning Cycle — Planning Cycle",
+          "contractRef": "CTR-2026-044 — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
+          "obligation": "Deliver quarterly uptime and incident report. — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
-          "dueDate": "2026-10-24",
+          "dueDate": "2026-11-29",
           "recurrence": "Quarterly"
         },
         {
           "id": "obligation-tracker-014",
           "state": "scheduled",
-          "contractRef": "CTR-2026-044 — Performance Review — Performance Review",
-          "obligation": "Deliver quarterly uptime and incident report. — Performance Review — Performance Review",
+          "contractRef": "CTR-2026-044 — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
+          "obligation": "Deliver quarterly uptime and incident report. — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
-          "dueDate": "2026-10-26",
+          "dueDate": "2026-12-04",
           "recurrence": "Annual"
         },
         {
           "id": "obligation-tracker-015",
           "state": "scheduled",
-          "contractRef": "CTR-2026-044 — Final Verification — Final Verification",
-          "obligation": "Deliver quarterly uptime and incident report. — Final Verification — Final Verification",
+          "contractRef": "CTR-2026-044 — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
+          "obligation": "Deliver quarterly uptime and incident report. — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
-          "dueDate": "2026-10-28",
+          "dueDate": "2026-12-09",
           "recurrence": "Event-driven"
         }
       ]
@@ -1466,135 +1466,135 @@
         {
           "id": "deal-room-qa-001",
           "state": "submitted",
-          "dealRef": "DEAL-2026-019 — North Region — North Region",
-          "question": "Which customer-data subprocessors are currently authorized? — North Region — North Region",
-          "requester": "Buyer Privacy Counsel — North Region — North Region",
+          "dealRef": "DEAL-2026-019 — North Region — North Region — North Region — North Region — North Region",
+          "question": "Which customer-data subprocessors are currently authorized? — North Region — North Region — North Region — North Region — North Region",
+          "requester": "Buyer Privacy Counsel — North Region — North Region — North Region — North Region — North Region",
           "answerOwner": "Avery Morgan",
           "evidenceReferences": "CONTRACT-N-0001"
         },
         {
           "id": "deal-room-qa-002",
           "state": "submitted",
-          "dealRef": "DEAL-2026-019 — Enterprise Account — Enterprise Account",
-          "question": "Which customer-data subprocessors are currently authorized? — Enterprise Account — Enterprise Account",
-          "requester": "Buyer Privacy Counsel — Enterprise Account — Enterprise Account",
+          "dealRef": "DEAL-2026-019 — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
+          "question": "Which customer-data subprocessors are currently authorized? — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
+          "requester": "Buyer Privacy Counsel — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "answerOwner": "Jordan Lee",
           "evidenceReferences": "CONTRACT-N-0002"
         },
         {
           "id": "deal-room-qa-003",
           "state": "submitted",
-          "dealRef": "DEAL-2026-019 — Quarterly Cycle — Quarterly Cycle",
-          "question": "Which customer-data subprocessors are currently authorized? — Quarterly Cycle — Quarterly Cycle",
-          "requester": "Buyer Privacy Counsel — Quarterly Cycle — Quarterly Cycle",
+          "dealRef": "DEAL-2026-019 — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
+          "question": "Which customer-data subprocessors are currently authorized? — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
+          "requester": "Buyer Privacy Counsel — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "answerOwner": "Taylor Brooks",
           "evidenceReferences": "CONTRACT-N-0003"
         },
         {
           "id": "deal-room-qa-004",
           "state": "submitted",
-          "dealRef": "DEAL-2026-019 — Priority Queue — Priority Queue",
-          "question": "Which customer-data subprocessors are currently authorized? — Priority Queue — Priority Queue",
-          "requester": "Buyer Privacy Counsel — Priority Queue — Priority Queue",
+          "dealRef": "DEAL-2026-019 — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
+          "question": "Which customer-data subprocessors are currently authorized? — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
+          "requester": "Buyer Privacy Counsel — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "answerOwner": "Morgan Chen",
           "evidenceReferences": "CONTRACT-N-0004"
         },
         {
           "id": "deal-room-qa-005",
           "state": "submitted",
-          "dealRef": "DEAL-2026-019 — Operations Review — Operations Review",
-          "question": "Which customer-data subprocessors are currently authorized? — Operations Review — Operations Review",
-          "requester": "Buyer Privacy Counsel — Operations Review — Operations Review",
+          "dealRef": "DEAL-2026-019 — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
+          "question": "Which customer-data subprocessors are currently authorized? — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
+          "requester": "Buyer Privacy Counsel — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "answerOwner": "Riley Patel",
           "evidenceReferences": "CONTRACT-N-0005"
         },
         {
           "id": "deal-room-qa-006",
           "state": "submitted",
-          "dealRef": "DEAL-2026-019 — Customer Request — Customer Request",
-          "question": "Which customer-data subprocessors are currently authorized? — Customer Request — Customer Request",
-          "requester": "Buyer Privacy Counsel — Customer Request — Customer Request",
+          "dealRef": "DEAL-2026-019 — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
+          "question": "Which customer-data subprocessors are currently authorized? — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
+          "requester": "Buyer Privacy Counsel — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "answerOwner": "Casey Nguyen",
           "evidenceReferences": "CONTRACT-N-0006"
         },
         {
           "id": "deal-room-qa-007",
           "state": "submitted",
-          "dealRef": "DEAL-2026-019 — Compliance Check — Compliance Check",
-          "question": "Which customer-data subprocessors are currently authorized? — Compliance Check — Compliance Check",
-          "requester": "Buyer Privacy Counsel — Compliance Check — Compliance Check",
+          "dealRef": "DEAL-2026-019 — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
+          "question": "Which customer-data subprocessors are currently authorized? — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
+          "requester": "Buyer Privacy Counsel — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "answerOwner": "Cameron Diaz",
           "evidenceReferences": "CONTRACT-N-0007"
         },
         {
           "id": "deal-room-qa-008",
           "state": "submitted",
-          "dealRef": "DEAL-2026-019 — Service Window — Service Window",
-          "question": "Which customer-data subprocessors are currently authorized? — Service Window — Service Window",
-          "requester": "Buyer Privacy Counsel — Service Window — Service Window",
+          "dealRef": "DEAL-2026-019 — Service Window — Service Window — Service Window — Service Window — Service Window",
+          "question": "Which customer-data subprocessors are currently authorized? — Service Window — Service Window — Service Window — Service Window — Service Window",
+          "requester": "Buyer Privacy Counsel — Service Window — Service Window — Service Window — Service Window — Service Window",
           "answerOwner": "Drew Wilson",
           "evidenceReferences": "CONTRACT-N-0008"
         },
         {
           "id": "deal-room-qa-009",
           "state": "submitted",
-          "dealRef": "DEAL-2026-019 — Quality Sample — Quality Sample",
-          "question": "Which customer-data subprocessors are currently authorized? — Quality Sample — Quality Sample",
-          "requester": "Buyer Privacy Counsel — Quality Sample — Quality Sample",
+          "dealRef": "DEAL-2026-019 — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
+          "question": "Which customer-data subprocessors are currently authorized? — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
+          "requester": "Buyer Privacy Counsel — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "answerOwner": "Emerson Clark",
           "evidenceReferences": "CONTRACT-N-0009"
         },
         {
           "id": "deal-room-qa-010",
           "state": "submitted",
-          "dealRef": "DEAL-2026-019 — Management Review — Management Review",
-          "question": "Which customer-data subprocessors are currently authorized? — Management Review — Management Review",
-          "requester": "Buyer Privacy Counsel — Management Review — Management Review",
+          "dealRef": "DEAL-2026-019 — Management Review — Management Review — Management Review — Management Review — Management Review",
+          "question": "Which customer-data subprocessors are currently authorized? — Management Review — Management Review — Management Review — Management Review — Management Review",
+          "requester": "Buyer Privacy Counsel — Management Review — Management Review — Management Review — Management Review — Management Review",
           "answerOwner": "Hayden Kim",
           "evidenceReferences": "CONTRACT-N-0010"
         },
         {
           "id": "deal-room-qa-011",
           "state": "submitted",
-          "dealRef": "DEAL-2026-019 — Exception Follow-up — Exception Follow-up",
-          "question": "Which customer-data subprocessors are currently authorized? — Exception Follow-up — Exception Follow-up",
-          "requester": "Buyer Privacy Counsel — Exception Follow-up — Exception Follow-up",
+          "dealRef": "DEAL-2026-019 — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
+          "question": "Which customer-data subprocessors are currently authorized? — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
+          "requester": "Buyer Privacy Counsel — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "answerOwner": "Jamie Rivera",
           "evidenceReferences": "CONTRACT-N-0011"
         },
         {
           "id": "deal-room-qa-012",
           "state": "submitted",
-          "dealRef": "DEAL-2026-019 — Evidence Package — Evidence Package",
-          "question": "Which customer-data subprocessors are currently authorized? — Evidence Package — Evidence Package",
-          "requester": "Buyer Privacy Counsel — Evidence Package — Evidence Package",
+          "dealRef": "DEAL-2026-019 — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
+          "question": "Which customer-data subprocessors are currently authorized? — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
+          "requester": "Buyer Privacy Counsel — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "answerOwner": "Kai Thompson",
           "evidenceReferences": "CONTRACT-N-0012"
         },
         {
           "id": "deal-room-qa-013",
           "state": "submitted",
-          "dealRef": "DEAL-2026-019 — Planning Cycle — Planning Cycle",
-          "question": "Which customer-data subprocessors are currently authorized? — Planning Cycle — Planning Cycle",
-          "requester": "Buyer Privacy Counsel — Planning Cycle — Planning Cycle",
+          "dealRef": "DEAL-2026-019 — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
+          "question": "Which customer-data subprocessors are currently authorized? — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
+          "requester": "Buyer Privacy Counsel — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "answerOwner": "Logan Shah",
           "evidenceReferences": "CONTRACT-N-0013"
         },
         {
           "id": "deal-room-qa-014",
           "state": "submitted",
-          "dealRef": "DEAL-2026-019 — Performance Review — Performance Review",
-          "question": "Which customer-data subprocessors are currently authorized? — Performance Review — Performance Review",
-          "requester": "Buyer Privacy Counsel — Performance Review — Performance Review",
+          "dealRef": "DEAL-2026-019 — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
+          "question": "Which customer-data subprocessors are currently authorized? — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
+          "requester": "Buyer Privacy Counsel — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "answerOwner": "Parker Evans",
           "evidenceReferences": "CONTRACT-N-0014"
         },
         {
           "id": "deal-room-qa-015",
           "state": "submitted",
-          "dealRef": "DEAL-2026-019 — Final Verification — Final Verification",
-          "question": "Which customer-data subprocessors are currently authorized? — Final Verification — Final Verification",
-          "requester": "Buyer Privacy Counsel — Final Verification — Final Verification",
+          "dealRef": "DEAL-2026-019 — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
+          "question": "Which customer-data subprocessors are currently authorized? — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
+          "requester": "Buyer Privacy Counsel — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "answerOwner": "Quinn Murphy",
           "evidenceReferences": "CONTRACT-N-0015"
         }
@@ -1706,136 +1706,136 @@
         {
           "id": "legal-summary-export-001",
           "state": "queued",
-          "matterRef": "DEAL-2026-019 — North Region — North Region",
+          "matterRef": "DEAL-2026-019 — North Region — North Region — North Region — North Region — North Region",
           "summaryScope": "Contract",
           "format": "PDF",
-          "requestedBy": "Transaction Counsel — North Region — North Region",
+          "requestedBy": "Transaction Counsel — North Region — North Region — North Region — North Region — North Region",
           "deliveryMethod": "Local download"
         },
         {
           "id": "legal-summary-export-002",
           "state": "queued",
-          "matterRef": "DEAL-2026-019 — Enterprise Account — Enterprise Account",
+          "matterRef": "DEAL-2026-019 — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "summaryScope": "Deal",
           "format": "DOCX",
-          "requestedBy": "Transaction Counsel — Enterprise Account — Enterprise Account",
+          "requestedBy": "Transaction Counsel — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "deliveryMethod": "Manual transfer"
         },
         {
           "id": "legal-summary-export-003",
           "state": "queued",
-          "matterRef": "DEAL-2026-019 — Quarterly Cycle — Quarterly Cycle",
+          "matterRef": "DEAL-2026-019 — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "summaryScope": "Portfolio",
           "format": "CSV",
-          "requestedBy": "Transaction Counsel — Quarterly Cycle — Quarterly Cycle",
+          "requestedBy": "Transaction Counsel — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "deliveryMethod": "Configured repository"
         },
         {
           "id": "legal-summary-export-004",
           "state": "queued",
-          "matterRef": "DEAL-2026-019 — Priority Queue — Priority Queue",
+          "matterRef": "DEAL-2026-019 — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "summaryScope": "Contract",
           "format": "PDF",
-          "requestedBy": "Transaction Counsel — Priority Queue — Priority Queue",
+          "requestedBy": "Transaction Counsel — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "deliveryMethod": "Local download"
         },
         {
           "id": "legal-summary-export-005",
           "state": "queued",
-          "matterRef": "DEAL-2026-019 — Operations Review — Operations Review",
+          "matterRef": "DEAL-2026-019 — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "summaryScope": "Deal",
           "format": "DOCX",
-          "requestedBy": "Transaction Counsel — Operations Review — Operations Review",
+          "requestedBy": "Transaction Counsel — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "deliveryMethod": "Manual transfer"
         },
         {
           "id": "legal-summary-export-006",
           "state": "queued",
-          "matterRef": "DEAL-2026-019 — Customer Request — Customer Request",
+          "matterRef": "DEAL-2026-019 — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "summaryScope": "Portfolio",
           "format": "CSV",
-          "requestedBy": "Transaction Counsel — Customer Request — Customer Request",
+          "requestedBy": "Transaction Counsel — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "deliveryMethod": "Configured repository"
         },
         {
           "id": "legal-summary-export-007",
           "state": "queued",
-          "matterRef": "DEAL-2026-019 — Compliance Check — Compliance Check",
+          "matterRef": "DEAL-2026-019 — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "summaryScope": "Contract",
           "format": "PDF",
-          "requestedBy": "Transaction Counsel — Compliance Check — Compliance Check",
+          "requestedBy": "Transaction Counsel — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "deliveryMethod": "Local download"
         },
         {
           "id": "legal-summary-export-008",
           "state": "queued",
-          "matterRef": "DEAL-2026-019 — Service Window — Service Window",
+          "matterRef": "DEAL-2026-019 — Service Window — Service Window — Service Window — Service Window — Service Window",
           "summaryScope": "Deal",
           "format": "DOCX",
-          "requestedBy": "Transaction Counsel — Service Window — Service Window",
+          "requestedBy": "Transaction Counsel — Service Window — Service Window — Service Window — Service Window — Service Window",
           "deliveryMethod": "Manual transfer"
         },
         {
           "id": "legal-summary-export-009",
           "state": "queued",
-          "matterRef": "DEAL-2026-019 — Quality Sample — Quality Sample",
+          "matterRef": "DEAL-2026-019 — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "summaryScope": "Portfolio",
           "format": "CSV",
-          "requestedBy": "Transaction Counsel — Quality Sample — Quality Sample",
+          "requestedBy": "Transaction Counsel — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "deliveryMethod": "Configured repository"
         },
         {
           "id": "legal-summary-export-010",
           "state": "queued",
-          "matterRef": "DEAL-2026-019 — Management Review — Management Review",
+          "matterRef": "DEAL-2026-019 — Management Review — Management Review — Management Review — Management Review — Management Review",
           "summaryScope": "Contract",
           "format": "PDF",
-          "requestedBy": "Transaction Counsel — Management Review — Management Review",
+          "requestedBy": "Transaction Counsel — Management Review — Management Review — Management Review — Management Review — Management Review",
           "deliveryMethod": "Local download"
         },
         {
           "id": "legal-summary-export-011",
           "state": "queued",
-          "matterRef": "DEAL-2026-019 — Exception Follow-up — Exception Follow-up",
+          "matterRef": "DEAL-2026-019 — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "summaryScope": "Deal",
           "format": "DOCX",
-          "requestedBy": "Transaction Counsel — Exception Follow-up — Exception Follow-up",
+          "requestedBy": "Transaction Counsel — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "deliveryMethod": "Manual transfer"
         },
         {
           "id": "legal-summary-export-012",
           "state": "queued",
-          "matterRef": "DEAL-2026-019 — Evidence Package — Evidence Package",
+          "matterRef": "DEAL-2026-019 — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "summaryScope": "Portfolio",
           "format": "CSV",
-          "requestedBy": "Transaction Counsel — Evidence Package — Evidence Package",
+          "requestedBy": "Transaction Counsel — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "deliveryMethod": "Configured repository"
         },
         {
           "id": "legal-summary-export-013",
           "state": "queued",
-          "matterRef": "DEAL-2026-019 — Planning Cycle — Planning Cycle",
+          "matterRef": "DEAL-2026-019 — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "summaryScope": "Contract",
           "format": "PDF",
-          "requestedBy": "Transaction Counsel — Planning Cycle — Planning Cycle",
+          "requestedBy": "Transaction Counsel — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "deliveryMethod": "Local download"
         },
         {
           "id": "legal-summary-export-014",
           "state": "queued",
-          "matterRef": "DEAL-2026-019 — Performance Review — Performance Review",
+          "matterRef": "DEAL-2026-019 — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "summaryScope": "Deal",
           "format": "DOCX",
-          "requestedBy": "Transaction Counsel — Performance Review — Performance Review",
+          "requestedBy": "Transaction Counsel — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "deliveryMethod": "Manual transfer"
         },
         {
           "id": "legal-summary-export-015",
           "state": "queued",
-          "matterRef": "DEAL-2026-019 — Final Verification — Final Verification",
+          "matterRef": "DEAL-2026-019 — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "summaryScope": "Portfolio",
           "format": "CSV",
-          "requestedBy": "Transaction Counsel — Final Verification — Final Verification",
+          "requestedBy": "Transaction Counsel — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "deliveryMethod": "Configured repository"
         }
       ]

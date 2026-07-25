@@ -1,5 +1,31 @@
 [
   {
+    "name": "Accept",
+    "canonicalKey": "accept",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/accept"
+    ],
+    "sourceProjects": [
+      "AIContractNegotiationAssistant"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIContractNegotiationAssistant",
+        "path": "backend/src/routes/redlines.js:90",
+        "route": "/:id/accept",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
     "name": "Activity Log",
     "canonicalKey": "activity log",
     "aliases": [
@@ -236,81 +262,13 @@
       "/ai-analyze"
     ],
     "sourceProjects": [
-      "AICannabisCultivationCompliance",
       "AIContractNegotiationAssistant",
-      "AIPatentResearchFiling",
-      "AISportsAgentContractAnalyzer",
-      "AiRegulatoryCompliance"
+      "AISportsAgentContractAnalyzer"
     ],
     "consolidatedFromApps": [
-      "legal-compliance-risk/contract-negotiation-assistant",
-      "legal-compliance-risk/immigration-case-manager",
-      "legal-compliance-risk/regulatory-compliance"
+      "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIPatentResearchFiling",
-        "path": "server/src/routes/routeFactory.js:178",
-        "route": "/ai-analyze",
-        "originApp": "legal-compliance-risk/immigration-case-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIPatentResearchFiling",
-        "path": "server/src/routes/routeFactory.js:199",
-        "route": "/:id/ai-analyze",
-        "originApp": "legal-compliance-risk/immigration-case-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AICannabisCultivationCompliance",
-        "path": "backend/src/routes/compliance.js:113",
-        "route": "/:id/ai-analyze",
-        "originApp": "legal-compliance-risk/regulatory-compliance"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AICannabisCultivationCompliance",
-        "path": "backend/src/routes/labTests.js:238",
-        "route": "/:id/ai-analyze",
-        "originApp": "legal-compliance-risk/regulatory-compliance"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AiRegulatoryCompliance",
-        "path": "backend/src/routes/compliance.js:157",
-        "route": "/:id/ai-analyze",
-        "originApp": "legal-compliance-risk/regulatory-compliance"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AiRegulatoryCompliance",
-        "path": "backend/src/routes/documents.js:149",
-        "route": "/:id/ai-analyze",
-        "originApp": "legal-compliance-risk/regulatory-compliance"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AiRegulatoryCompliance",
-        "path": "backend/src/routes/incidents.js:160",
-        "route": "/:id/ai-analyze",
-        "originApp": "legal-compliance-risk/regulatory-compliance"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AiRegulatoryCompliance",
-        "path": "backend/src/routes/risks.js:165",
-        "route": "/:id/ai-analyze",
-        "originApp": "legal-compliance-risk/regulatory-compliance"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AiRegulatoryCompliance",
-        "path": "backend/src/routes/trainingTracker.js:135",
-        "route": "/:id/ai-analyze",
-        "originApp": "legal-compliance-risk/regulatory-compliance"
-      },
       {
         "kind": "api",
         "sourceProject": "AIContractNegotiationAssistant",
@@ -471,6 +429,32 @@
     ]
   },
   {
+    "name": "AI Contract Assistant",
+    "canonicalKey": "ai assistant contract",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/AIChatPage"
+    ],
+    "sourceProjects": [
+      "AIContractLifecycleManager"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractLifecycleManager",
+        "path": "frontend/src/pages/AIChatPage.js:1",
+        "route": "/AIChatPage",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
     "name": "AI Custom",
     "canonicalKey": "ai custom",
     "aliases": [
@@ -525,6 +509,32 @@
     ]
   },
   {
+    "name": "AI Draft From Scratch",
+    "canonicalKey": "ai draft from scratch",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-tools/custom?tool=draft-from-scratch"
+    ],
+    "sourceProjects": [
+      "AIContractNegotiationAssistant"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractNegotiationAssistant",
+        "path": "frontend/src/pages/AICustomTools.tsx:14",
+        "route": "/ai-tools/custom?tool=draft-from-scratch",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
     "name": "AI Ediscovery",
     "canonicalKey": "ai ediscovery",
     "aliases": [],
@@ -554,6 +564,32 @@
         "sourceProject": "AIContractLifecycleManager",
         "path": "frontend/src/App.js:346",
         "route": "/ai-ediscovery",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
+    "name": "AI Review",
+    "canonicalKey": "ai review",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/ai-review"
+    ],
+    "sourceProjects": [
+      "AIContractLifecycleManager"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIContractLifecycleManager",
+        "path": "backend/routes/documents.js:162",
+        "route": "/:id/ai-review",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
       }
     ]
@@ -615,9 +651,11 @@
     "canonicalKey": "amendment impact",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-custom?tool=amendment-impact",
       "/amendment-impact"
     ],
     "sourceProjects": [
@@ -627,6 +665,13 @@
       "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractLifecycleManager",
+        "path": "frontend/src/pages/AICustomToolsPage.js:27",
+        "route": "/ai-custom?tool=amendment-impact",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIContractLifecycleManager",
@@ -751,6 +796,41 @@
         "sourceProject": "AIStrategicSourcingNegotiation",
         "path": "backend/routes/ai.js:228",
         "route": "/analyze-spend",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Approval Workflow",
+    "canonicalKey": "approval workflow",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "page"
+    ],
+    "routes": [
+      "/approval-workflow",
+      "/approvals"
+    ],
+    "sourceProjects": [
+      "AIStrategicSourcingNegotiation"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/ApprovalsPage.js:1",
+        "route": "/approvals",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/App.js:130",
+        "route": "/approval-workflow",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
       }
     ]
@@ -928,6 +1008,32 @@
         "sourceProject": "AIContractLifecycleManager",
         "path": "frontend/src/App.js:361",
         "route": "/gap/approvals-lacks-predict-approval-likelihood",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Auction Management",
+    "canonicalKey": "auction",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/auctions"
+    ],
+    "sourceProjects": [
+      "AIStrategicSourcingNegotiation"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/AuctionsPage.js:1",
+        "route": "/auctions",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
       }
     ]
@@ -1160,9 +1266,11 @@
     "canonicalKey": "auto redline",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-custom?tool=auto-redline",
       "/auto-redline"
     ],
     "sourceProjects": [
@@ -1172,6 +1280,13 @@
       "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractLifecycleManager",
+        "path": "frontend/src/pages/AICustomToolsPage.js:11",
+        "route": "/ai-custom?tool=auto-redline",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIContractLifecycleManager",
@@ -1186,9 +1301,11 @@
     "canonicalKey": "auto engine redline",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools/custom?tool=auto-redline-engine",
       "/auto-redline-engine"
     ],
     "sourceProjects": [
@@ -1198,6 +1315,13 @@
       "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractNegotiationAssistant",
+        "path": "frontend/src/pages/AICustomTools.tsx:93",
+        "route": "/ai-tools/custom?tool=auto-redline-engine",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIContractNegotiationAssistant",
@@ -1255,6 +1379,32 @@
         "sourceProject": "AIContractNegotiationAssistant",
         "path": "frontend/src/App.tsx:190",
         "route": "/cf/benchmarking-against-market",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Bid Comparison Matrix",
+    "canonicalKey": "bid comparison matrix",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/bids"
+    ],
+    "sourceProjects": [
+      "AIStrategicSourcingNegotiation"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/BidsPage.js:1",
+        "route": "/bids",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
       }
     ]
@@ -1453,15 +1603,13 @@
   {
     "name": "Category Strategy",
     "canonicalKey": "category strategy",
-    "aliases": [
-      "Category Strategy Page"
-    ],
+    "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
-      "/CategoryStrategyPage",
       "/category-strategy"
     ],
     "sourceProjects": [
@@ -1471,6 +1619,13 @@
       "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/CategoryStrategyPage.js:1",
+        "route": "/category-strategy",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIStrategicSourcingNegotiation",
@@ -1491,7 +1646,26 @@
         "path": "frontend/src/pages/Dashboard.js:57",
         "route": "/category-strategy",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Category Strategy Page",
+    "canonicalKey": "category strategy",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CategoryStrategyPage"
+    ],
+    "sourceProjects": [
+      "AIStrategicSourcingNegotiation"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
       {
         "kind": "page",
         "sourceProject": "AIStrategicSourcingNegotiation",
@@ -2585,9 +2759,11 @@
     "canonicalKey": "clause conflict detector",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools/custom?tool=clause-conflict-detector",
       "/clause-conflict-detector"
     ],
     "sourceProjects": [
@@ -2597,6 +2773,13 @@
       "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractNegotiationAssistant",
+        "path": "frontend/src/pages/AICustomTools.tsx:51",
+        "route": "/ai-tools/custom?tool=clause-conflict-detector",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIContractNegotiationAssistant",
@@ -2661,6 +2844,32 @@
         "sourceProject": "AIContractNegotiationAssistant",
         "path": "backend/src/routes/customViews.js:200",
         "route": "/clause-library",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Clause Library Search",
+    "canonicalKey": "clause library search",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-custom?tool=clause-library-search"
+    ],
+    "sourceProjects": [
+      "AIContractLifecycleManager"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractLifecycleManager",
+        "path": "frontend/src/pages/AICustomToolsPage.js:18",
+        "route": "/ai-custom?tool=clause-library-search",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
       }
     ]
@@ -3466,6 +3675,58 @@
     ]
   },
   {
+    "name": "Compliance Drift Detector",
+    "canonicalKey": "compliance detector drift",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-custom?tool=compliance-drift"
+    ],
+    "sourceProjects": [
+      "AIContractLifecycleManager"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractLifecycleManager",
+        "path": "frontend/src/pages/AICustomToolsPage.js:49",
+        "route": "/ai-custom?tool=compliance-drift",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Compliance Tracking",
+    "canonicalKey": "compliance tracking",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/compliance"
+    ],
+    "sourceProjects": [
+      "AIStrategicSourcingNegotiation"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/CompliancePage.js:1",
+        "route": "/compliance",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
     "name": "Contract Benchmarking",
     "canonicalKey": "benchmarking contract",
     "aliases": [],
@@ -3496,6 +3757,7 @@
     "canonicalKey": "comparable contract",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -3509,6 +3771,13 @@
       "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISportsAgentContractAnalyzer",
+        "path": "frontend/src/pages/ContractComparables.jsx:1",
+        "route": "/contract-comparables",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
       {
         "kind": "page",
         "sourceProject": "AISportsAgentContractAnalyzer",
@@ -3526,13 +3795,41 @@
     ]
   },
   {
+    "name": "Contract Drafting",
+    "canonicalKey": "contract drafting",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/contracts"
+    ],
+    "sourceProjects": [
+      "AIStrategicSourcingNegotiation"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/ContractsPage.js:1",
+        "route": "/contracts",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
     "name": "Contract Health",
     "canonicalKey": "contract health",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-advanced?tool=contract-health",
       "/contract-health"
     ],
     "sourceProjects": [
@@ -3542,6 +3839,13 @@
       "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractLifecycleManager",
+        "path": "frontend/src/pages/AIAdvancedPage.js:18",
+        "route": "/ai-advanced?tool=contract-health",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIContractLifecycleManager",
@@ -3580,57 +3884,27 @@
   {
     "name": "Contracts",
     "canonicalKey": "contract",
-    "aliases": [
-      "Contract",
-      "Contract Detail",
-      "Contract Details",
-      "Contracts List",
-      "Contracts Page"
-    ],
+    "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
-      "model",
       "page"
     ],
     "routes": [
-      "/ContractDetail",
-      "/ContractDetails",
       "/Contracts",
-      "/ContractsPage",
-      "/analyze/contract",
-      "/contracts",
-      "/contracts-list"
+      "/ai-tools/chat-about-contract",
+      "/contracts"
     ],
     "sourceProjects": [
       "AIContractLifecycleManager",
       "AIContractNegotiationAssistant",
-      "AIPublicRecordsSearchAgent",
       "AISportsAgentContractAnalyzer",
-      "AIStrategicSourcingNegotiation",
-      "AIVendorRiskPerformanceScorer",
-      "government_contracts"
+      "AIStrategicSourcingNegotiation"
     ],
     "consolidatedFromApps": [
-      "legal-compliance-risk/contract-negotiation-assistant",
-      "legal-compliance-risk/due-diligence-assistant",
-      "legal-compliance-risk/public-records-search-agent",
-      "legal-compliance-risk/vendor-contract-risk-monitor"
+      "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIPublicRecordsSearchAgent",
-        "path": "backend/routes/ai.js:234",
-        "route": "/analyze/contract",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIContractNegotiationAssistant",
-        "path": "frontend/src/pages/ContractDetail.tsx",
-        "route": "/ContractDetail",
-        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
-      },
       {
         "kind": "api",
         "sourceProject": "AIContractLifecycleManager",
@@ -3650,6 +3924,13 @@
         "sourceProject": "AIContractLifecycleManager",
         "path": "frontend/src/pages/Dashboard.js:7",
         "route": "/contracts",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractNegotiationAssistant",
+        "path": "frontend/src/pages/ChatAboutContractStateless.tsx:1",
+        "route": "/ai-tools/chat-about-contract",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
       },
       {
@@ -3734,6 +4015,60 @@
         "sourceProject": "AIStrategicSourcingNegotiation",
         "path": "frontend/src/pages/Dashboard.js:47",
         "route": "/contracts",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Contracts Page",
+    "canonicalKey": "contract",
+    "aliases": [
+      "Contract",
+      "Contract Detail",
+      "Contract Details",
+      "Contracts",
+      "Contracts List"
+    ],
+    "kinds": [
+      "api",
+      "model",
+      "page"
+    ],
+    "routes": [
+      "/ContractDetail",
+      "/ContractDetails",
+      "/ContractsPage",
+      "/analyze/contract",
+      "/contracts",
+      "/contracts-list"
+    ],
+    "sourceProjects": [
+      "AIContractNegotiationAssistant",
+      "AIPublicRecordsSearchAgent",
+      "AISportsAgentContractAnalyzer",
+      "AIStrategicSourcingNegotiation",
+      "AIVendorRiskPerformanceScorer",
+      "government_contracts"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant",
+      "legal-compliance-risk/due-diligence-assistant",
+      "legal-compliance-risk/public-records-search-agent",
+      "legal-compliance-risk/vendor-contract-risk-monitor"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPublicRecordsSearchAgent",
+        "path": "backend/routes/ai.js:234",
+        "route": "/analyze/contract",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIContractNegotiationAssistant",
+        "path": "frontend/src/pages/ContractDetail.tsx",
+        "route": "/ContractDetail",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
       },
       {
@@ -4141,6 +4476,32 @@
         "path": "frontend/src/App.js:580",
         "route": "/custom-views",
         "originApp": "legal-compliance-risk/due-diligence-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Delivery Quality Risk Predictor",
+    "canonicalKey": "delivery predictor quality risk",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/delivery-risk"
+    ],
+    "sourceProjects": [
+      "AIStrategicSourcingNegotiation"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/DeliveryRiskPage.js:1",
+        "route": "/delivery-risk",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
       }
     ]
   },
@@ -5961,6 +6322,32 @@
     ]
   },
   {
+    "name": "Historical Contract Analytics",
+    "canonicalKey": "analytic contract historical",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-tools/custom?tool=historical-analytics"
+    ],
+    "sourceProjects": [
+      "AIContractNegotiationAssistant"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractNegotiationAssistant",
+        "path": "frontend/src/pages/AICustomTools.tsx:40",
+        "route": "/ai-tools/custom?tool=historical-analytics",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
     "name": "Info",
     "canonicalKey": "info",
     "aliases": [],
@@ -6199,16 +6586,15 @@
   {
     "name": "Injury Impact",
     "canonicalKey": "impact injury",
-    "aliases": [
-      "Injury Impact Page"
-    ],
+    "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
-      "/InjuryImpactPage",
-      "/injury-impact"
+      "/injury-impact",
+      "/injury-impact?tool=injury-impact"
     ],
     "sourceProjects": [
       "AISportsAgentContractAnalyzer"
@@ -6217,6 +6603,13 @@
       "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISportsAgentContractAnalyzer",
+        "path": "frontend/src/pages/InjuryImpactPage.jsx:51",
+        "route": "/injury-impact?tool=injury-impact",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AISportsAgentContractAnalyzer",
@@ -6237,7 +6630,26 @@
         "path": "frontend/src/components/Layout.jsx:20",
         "route": "/injury-impact",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Injury Impact Page",
+    "canonicalKey": "impact injury",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/InjuryImpactPage"
+    ],
+    "sourceProjects": [
+      "AISportsAgentContractAnalyzer"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
       {
         "kind": "page",
         "sourceProject": "AISportsAgentContractAnalyzer",
@@ -6293,6 +6705,56 @@
         "sourceProject": "AISportsAgentContractAnalyzer",
         "path": "frontend/src/pages/InjuryReportsPage.jsx",
         "route": "/InjuryReportsPage",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Input",
+    "canonicalKey": "input",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-tools/highlight-risks",
+      "/ai-tools/rank-risk-clauses",
+      "/ai-tools/standard-terms-compare",
+      "/ai-tools/suggest-redline-counter"
+    ],
+    "sourceProjects": [
+      "AIContractNegotiationAssistant"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractNegotiationAssistant",
+        "path": "frontend/src/pages/HighlightRisksStateless.tsx:1",
+        "route": "/ai-tools/highlight-risks",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractNegotiationAssistant",
+        "path": "frontend/src/pages/RankRiskClausesStateless.tsx:1",
+        "route": "/ai-tools/rank-risk-clauses",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractNegotiationAssistant",
+        "path": "frontend/src/pages/StandardTermsCompareStateless.tsx:1",
+        "route": "/ai-tools/standard-terms-compare",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractNegotiationAssistant",
+        "path": "frontend/src/pages/SuggestRedlineCounterStateless.tsx:1",
+        "route": "/ai-tools/suggest-redline-counter",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
       }
     ]
@@ -6368,6 +6830,32 @@
     ]
   },
   {
+    "name": "Invoice Anomaly Detection",
+    "canonicalKey": "anomaly detection invoice",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/invoice-anomaly"
+    ],
+    "sourceProjects": [
+      "AIStrategicSourcingNegotiation"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/InvoiceAnomalyPage.js:1",
+        "route": "/invoice-anomaly",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
     "name": "League Rules",
     "canonicalKey": "league rule",
     "aliases": [
@@ -6424,46 +6912,20 @@
       "Lease Analyzer Detail"
     ],
     "kinds": [
-      "api",
       "page"
     ],
     "routes": [
       "/LeaseAnalyzer",
       "/LeaseAnalyzerDetail",
-      "/ai-tools/lease-analyzer",
-      "/lease-analyzer",
-      "/tenancies/:id/lease-analyzer"
+      "/ai-tools/lease-analyzer"
     ],
     "sourceProjects": [
-      "AIContractNegotiationAssistant",
-      "AITenantRightsAdvisor"
+      "AIContractNegotiationAssistant"
     ],
     "consolidatedFromApps": [
-      "legal-compliance-risk/contract-negotiation-assistant",
-      "legal-compliance-risk/tenant-rights-advisor"
+      "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AITenantRightsAdvisor",
-        "path": "backend/routes/ai.js:59",
-        "route": "/lease-analyzer",
-        "originApp": "legal-compliance-risk/tenant-rights-advisor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AITenantRightsAdvisor",
-        "path": "frontend/src/App.jsx:64",
-        "route": "/tenancies/:id/lease-analyzer",
-        "originApp": "legal-compliance-risk/tenant-rights-advisor"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AITenantRightsAdvisor",
-        "path": "frontend/src/pages/LeaseAnalyzer.jsx",
-        "route": "/LeaseAnalyzer",
-        "originApp": "legal-compliance-risk/tenant-rights-advisor"
-      },
       {
         "kind": "page",
         "sourceProject": "AIContractNegotiationAssistant",
@@ -6592,6 +7054,32 @@
         "sourceProject": "AIStrategicSourcingNegotiation",
         "path": "frontend/src/pages/MarketIntelPage.js",
         "route": "/MarketIntelPage",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Market Intelligence",
+    "canonicalKey": "intelligence market",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/market-intel"
+    ],
+    "sourceProjects": [
+      "AIStrategicSourcingNegotiation"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/MarketIntelPage.js:1",
+        "route": "/market-intel",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
       }
     ]
@@ -6852,6 +7340,41 @@
     ]
   },
   {
+    "name": "Negotiation Simulator",
+    "canonicalKey": "negotiation simulator",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "api"
+    ],
+    "routes": [
+      "/ai-custom?tool=negotiation-simulator",
+      "/negotiation-simulator"
+    ],
+    "sourceProjects": [
+      "AIContractLifecycleManager"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractLifecycleManager",
+        "path": "frontend/src/pages/AICustomToolsPage.js:34",
+        "route": "/ai-custom?tool=negotiation-simulator",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIContractLifecycleManager",
+        "path": "backend/routes/aiCustom.js:182",
+        "route": "/negotiation-simulator",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
     "name": "Negotiation Tactics",
     "canonicalKey": "negotiation tactic",
     "aliases": [],
@@ -6873,6 +7396,32 @@
         "sourceProject": "AISportsAgentContractAnalyzer",
         "path": "backend/src/routes/ai.js:331",
         "route": "/negotiation-tactics",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Negotiation Talking Points",
+    "canonicalKey": "negotiation point talking",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/negotiation"
+    ],
+    "sourceProjects": [
+      "AIStrategicSourcingNegotiation"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/NegotiationPage.js:1",
+        "route": "/negotiation",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
       }
     ]
@@ -6934,6 +7483,7 @@
     "canonicalKey": "negotiation room war",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -6947,6 +7497,13 @@
       "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISportsAgentContractAnalyzer",
+        "path": "frontend/src/pages/NegotiationWarRoom.jsx:1",
+        "route": "/negotiation-war-room",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
       {
         "kind": "page",
         "sourceProject": "AISportsAgentContractAnalyzer",
@@ -7320,9 +7877,11 @@
     "canonicalKey": "extractor obligation",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-advanced?tool=obligation-extractor",
       "/obligation-extractor"
     ],
     "sourceProjects": [
@@ -7332,6 +7891,13 @@
       "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractLifecycleManager",
+        "path": "frontend/src/pages/AIAdvancedPage.js:8",
+        "route": "/ai-advanced?tool=obligation-extractor",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIContractLifecycleManager",
@@ -7635,9 +8201,11 @@
     "canonicalKey": "intelligence party",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-custom?tool=party-intelligence",
       "/party-intelligence"
     ],
     "sourceProjects": [
@@ -7647,6 +8215,13 @@
       "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractLifecycleManager",
+        "path": "frontend/src/pages/AICustomToolsPage.js:56",
+        "route": "/ai-custom?tool=party-intelligence",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIContractLifecycleManager",
@@ -7748,6 +8323,32 @@
         "sourceProject": "AIStrategicSourcingNegotiation",
         "path": "backend/routes/ai.js:363",
         "route": "/performance-review",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Performance Scorecards",
+    "canonicalKey": "performance scorecard",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/scorecards"
+    ],
+    "sourceProjects": [
+      "AIStrategicSourcingNegotiation"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/ScorecardsPage.js:1",
+        "route": "/scorecards",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
       }
     ]
@@ -7942,16 +8543,15 @@
   {
     "name": "Player Valuation",
     "canonicalKey": "player valuation",
-    "aliases": [
-      "Player Valuation Page"
-    ],
+    "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
-      "/PlayerValuationPage",
-      "/player-valuation"
+      "/player-valuation",
+      "/player-valuation?tool=player-valuation"
     ],
     "sourceProjects": [
       "AISportsAgentContractAnalyzer"
@@ -7960,6 +8560,13 @@
       "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISportsAgentContractAnalyzer",
+        "path": "frontend/src/pages/PlayerValuationPage.jsx:50",
+        "route": "/player-valuation?tool=player-valuation",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AISportsAgentContractAnalyzer",
@@ -7980,7 +8587,26 @@
         "path": "frontend/src/components/Layout.jsx:19",
         "route": "/player-valuation",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Player Valuation Page",
+    "canonicalKey": "player valuation",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/PlayerValuationPage"
+    ],
+    "sourceProjects": [
+      "AISportsAgentContractAnalyzer"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
       {
         "kind": "page",
         "sourceProject": "AISportsAgentContractAnalyzer",
@@ -8110,6 +8736,32 @@
     ]
   },
   {
+    "name": "Precedent Pricing Recommender",
+    "canonicalKey": "precedent pricing recommender",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-tools/custom?tool=pricing-recommender"
+    ],
+    "sourceProjects": [
+      "AIContractNegotiationAssistant"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractNegotiationAssistant",
+        "path": "frontend/src/pages/AICustomTools.tsx:80",
+        "route": "/ai-tools/custom?tool=pricing-recommender",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
     "name": "Precedent Scale",
     "canonicalKey": "precedent scale",
     "aliases": [],
@@ -8140,9 +8792,11 @@
     "canonicalKey": "approval likelihood predict",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-advanced?tool=predict-approval-likelihood",
       "/predict-approval-likelihood"
     ],
     "sourceProjects": [
@@ -8152,6 +8806,13 @@
       "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractLifecycleManager",
+        "path": "frontend/src/pages/AIAdvancedPage.js:28",
+        "route": "/ai-advanced?tool=predict-approval-likelihood",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIContractLifecycleManager",
@@ -8166,9 +8827,11 @@
     "canonicalKey": "predict renewal success",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-advanced?tool=predict-renewal-success",
       "/predict-renewal-success"
     ],
     "sourceProjects": [
@@ -8178,6 +8841,13 @@
       "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractLifecycleManager",
+        "path": "frontend/src/pages/AIAdvancedPage.js:23",
+        "route": "/ai-advanced?tool=predict-renewal-success",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIContractLifecycleManager",
@@ -8348,6 +9018,32 @@
         "sourceProject": "AIContractLifecycleManager",
         "path": "backend/routes/ops.js:293",
         "route": "/rbac",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Red Team Negotiation Simulator",
+    "canonicalKey": "negotiation red simulator team",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-tools/custom?tool=redteam-simulator"
+    ],
+    "sourceProjects": [
+      "AIContractNegotiationAssistant"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractNegotiationAssistant",
+        "path": "frontend/src/pages/AICustomTools.tsx:28",
+        "route": "/ai-tools/custom?tool=redteam-simulator",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
       }
     ]
@@ -8627,6 +9323,82 @@
     ]
   },
   {
+    "name": "Regulatory Update Monitor",
+    "canonicalKey": "monitor regulatory",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-tools/custom?tool=regulatory-monitor"
+    ],
+    "sourceProjects": [
+      "AIContractNegotiationAssistant"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractNegotiationAssistant",
+        "path": "frontend/src/pages/AICustomTools.tsx:60",
+        "route": "/ai-tools/custom?tool=regulatory-monitor",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Reject",
+    "canonicalKey": "reject",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/reject"
+    ],
+    "sourceProjects": [
+      "AIContractLifecycleManager",
+      "AIContractNegotiationAssistant",
+      "AIPermitZoningCompliance"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant",
+      "legal-compliance-risk/regulatory-compliance"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPermitZoningCompliance",
+        "path": "backend/routes/permits.js:184",
+        "route": "/:id/reject",
+        "originApp": "legal-compliance-risk/regulatory-compliance"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIContractLifecycleManager",
+        "path": "backend/routes/approvals.js:133",
+        "route": "/:id/reject",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIContractNegotiationAssistant",
+        "path": "backend/src/routes/approvals.js:129",
+        "route": "/:id/reject",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIContractNegotiationAssistant",
+        "path": "backend/src/routes/redlines.js:103",
+        "route": "/:id/reject",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
     "name": "Release Plan",
     "canonicalKey": "plan release",
     "aliases": [],
@@ -8683,9 +9455,11 @@
     "canonicalKey": "advisor renewal",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-advanced?tool=renewal-advisor",
       "/renewal-advisor"
     ],
     "sourceProjects": [
@@ -8695,6 +9469,13 @@
       "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractLifecycleManager",
+        "path": "frontend/src/pages/AIAdvancedPage.js:13",
+        "route": "/ai-advanced?tool=renewal-advisor",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIContractLifecycleManager",
@@ -8709,9 +9490,11 @@
     "canonicalKey": "generator renewal",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-custom?tool=renewal-generator",
       "/renewal-generator"
     ],
     "sourceProjects": [
@@ -8721,6 +9504,13 @@
       "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractLifecycleManager",
+        "path": "frontend/src/pages/AICustomToolsPage.js:42",
+        "route": "/ai-custom?tool=renewal-generator",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIContractLifecycleManager",
@@ -9085,6 +9875,32 @@
     ]
   },
   {
+    "name": "Rfp Generation",
+    "canonicalKey": "generation rfp",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/rfp"
+    ],
+    "sourceProjects": [
+      "AIStrategicSourcingNegotiation"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/RFPPage.js:1",
+        "route": "/rfp",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
     "name": "Risk Analysis",
     "canonicalKey": "analysis risk",
     "aliases": [],
@@ -9106,6 +9922,55 @@
         "sourceProject": "AIContractNegotiationAssistant",
         "path": "frontend/src/pages/RiskAnalysis.tsx",
         "route": "/RiskAnalysis",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Risk Assessment",
+    "canonicalKey": "assessment risk",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/risk-assessment"
+    ],
+    "sourceProjects": [
+      "AIStrategicSourcingNegotiation"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/RiskAssessmentPage.js:1",
+        "route": "/risk-assessment",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "backend/routes/search.js:74",
+        "route": "/risk-assessment",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/App.js:116",
+        "route": "/risk-assessment",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/Dashboard.js:51",
+        "route": "/risk-assessment",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
       }
     ]
@@ -9445,6 +10310,32 @@
     ]
   },
   {
+    "name": "Savings Tracker",
+    "canonicalKey": "saving tracker",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/savings"
+    ],
+    "sourceProjects": [
+      "AIStrategicSourcingNegotiation"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/SavingsPage.js:1",
+        "route": "/savings",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
     "name": "Scan Compliance",
     "canonicalKey": "compliance scan",
     "aliases": [],
@@ -9611,17 +10502,41 @@
     ]
   },
   {
+    "name": "Should Cost Modeling",
+    "canonicalKey": "cost modeling should",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/cost-models"
+    ],
+    "sourceProjects": [
+      "AIStrategicSourcingNegotiation"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/CostModelsPage.js:1",
+        "route": "/cost-models",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
     "name": "Spend Analytics",
     "canonicalKey": "analytic spend",
-    "aliases": [
-      "Spend Analytics Page"
-    ],
+    "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
-      "/SpendAnalyticsPage",
       "/spend-analytics"
     ],
     "sourceProjects": [
@@ -9631,6 +10546,13 @@
       "legal-compliance-risk/contract-negotiation-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/SpendAnalyticsPage.js:1",
+        "route": "/spend-analytics",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIStrategicSourcingNegotiation",
@@ -9651,7 +10573,26 @@
         "path": "frontend/src/pages/Dashboard.js:49",
         "route": "/spend-analytics",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Spend Analytics Page",
+    "canonicalKey": "analytic spend",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/SpendAnalyticsPage"
+    ],
+    "sourceProjects": [
+      "AIStrategicSourcingNegotiation"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
       {
         "kind": "page",
         "sourceProject": "AIStrategicSourcingNegotiation",
@@ -9970,6 +10911,58 @@
     ]
   },
   {
+    "name": "Supplier Diversity Optimizer",
+    "canonicalKey": "diversity optimizer supplier",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/supplier-diversity"
+    ],
+    "sourceProjects": [
+      "AIStrategicSourcingNegotiation"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/SupplierDiversityPage.js:1",
+        "route": "/supplier-diversity",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Supplier Management",
+    "canonicalKey": "supplier",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/suppliers"
+    ],
+    "sourceProjects": [
+      "AIStrategicSourcingNegotiation"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/SuppliersPage.js:1",
+        "route": "/suppliers",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
     "name": "Supplier Risk Heatmap",
     "canonicalKey": "heatmap risk supplier",
     "aliases": [],
@@ -10107,6 +11100,32 @@
     ]
   },
   {
+    "name": "Supply Chain Resilience Map",
+    "canonicalKey": "chain map resilience supply",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/supply-chain-resilience"
+    ],
+    "sourceProjects": [
+      "AIStrategicSourcingNegotiation"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIStrategicSourcingNegotiation",
+        "path": "frontend/src/pages/SupplyChainResiliencePage.js:1",
+        "route": "/supply-chain-resilience",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
     "name": "Team Rosters",
     "canonicalKey": "roster team",
     "aliases": [
@@ -10152,6 +11171,32 @@
         "sourceProject": "AISportsAgentContractAnalyzer",
         "path": "frontend/src/pages/TeamRostersPage.jsx",
         "route": "/TeamRostersPage",
+        "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Term Sentiment Analysis",
+    "canonicalKey": "analysis sentiment term",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-tools/custom?tool=sentiment-analysis"
+    ],
+    "sourceProjects": [
+      "AIContractNegotiationAssistant"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/contract-negotiation-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIContractNegotiationAssistant",
+        "path": "frontend/src/pages/AICustomTools.tsx:70",
+        "route": "/ai-tools/custom?tool=sentiment-analysis",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
       }
     ]
