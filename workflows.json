@@ -3,70 +3,1934 @@
   "appId": "contract-negotiation-assistant",
   "workflows": [
     {
-      "id": "contract-upload", "title": "Contract File Intake", "description": "Capture contracts, amendments, schedules, exhibits, and diligence files with an explicit local or configured source.",
-      "fields": [{"key":"batchRef","label":"Upload Batch","type":"text","required":true},{"key":"contractName","label":"Contract Name","type":"text","required":true},{"key":"fileType","label":"File Type","type":"select","required":true,"options":["Contract","Amendment","Schedule","Exhibit","Diligence file"]},{"key":"source","label":"File Source","type":"select","required":true,"options":["Local upload","Manual record","Configured repository"]},{"key":"matterOwner","label":"Matter Owner","type":"text","required":true}],
-      "states": ["draft","uploaded","extracting","validated","rejected"],
-      "transitions": [{"id":"upload","label":"Record Upload","from":["draft"],"to":"uploaded"},{"id":"extract","label":"Extract File","from":["uploaded"],"to":"extracting"},{"id":"validate","label":"Validate File","from":["extracting"],"to":"validated"},{"id":"reject","label":"Reject File","from":["uploaded","extracting"],"to":"rejected"}],
-      "seeds": [{"id":"contract-file-1001","state":"draft","batchRef":"CTR-BATCH-0713","contractName":"Northstar SaaS Master Agreement","fileType":"Contract","source":"Local upload","matterOwner":"Jordan Ellis"}]
+      "id": "contract-upload",
+      "title": "Contract File Intake",
+      "description": "Capture contracts, amendments, schedules, exhibits, and diligence files with an explicit local or configured source.",
+      "fields": [
+        {
+          "key": "batchRef",
+          "label": "Upload Batch",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "contractName",
+          "label": "Contract Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "fileType",
+          "label": "File Type",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Contract",
+            "Amendment",
+            "Schedule",
+            "Exhibit",
+            "Diligence file"
+          ]
+        },
+        {
+          "key": "source",
+          "label": "File Source",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Local upload",
+            "Manual record",
+            "Configured repository"
+          ]
+        },
+        {
+          "key": "matterOwner",
+          "label": "Matter Owner",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "states": [
+        "draft",
+        "uploaded",
+        "extracting",
+        "validated",
+        "rejected"
+      ],
+      "transitions": [
+        {
+          "id": "upload",
+          "label": "Record Upload",
+          "from": [
+            "draft"
+          ],
+          "to": "uploaded"
+        },
+        {
+          "id": "extract",
+          "label": "Extract File",
+          "from": [
+            "uploaded"
+          ],
+          "to": "extracting"
+        },
+        {
+          "id": "validate",
+          "label": "Validate File",
+          "from": [
+            "extracting"
+          ],
+          "to": "validated"
+        },
+        {
+          "id": "reject",
+          "label": "Reject File",
+          "from": [
+            "uploaded",
+            "extracting"
+          ],
+          "to": "rejected"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "contract-upload-001",
+          "state": "draft",
+          "batchRef": "CTR-BATCH-0713 — North Region — North Region",
+          "contractName": "Northstar SaaS Master Agreement — North Region — North Region",
+          "fileType": "Contract",
+          "source": "Local upload",
+          "matterOwner": "Avery Morgan"
+        },
+        {
+          "id": "contract-upload-002",
+          "state": "draft",
+          "batchRef": "CTR-BATCH-0713 — Enterprise Account — Enterprise Account",
+          "contractName": "Northstar SaaS Master Agreement — Enterprise Account — Enterprise Account",
+          "fileType": "Amendment",
+          "source": "Manual record",
+          "matterOwner": "Jordan Lee"
+        },
+        {
+          "id": "contract-upload-003",
+          "state": "draft",
+          "batchRef": "CTR-BATCH-0713 — Quarterly Cycle — Quarterly Cycle",
+          "contractName": "Northstar SaaS Master Agreement — Quarterly Cycle — Quarterly Cycle",
+          "fileType": "Schedule",
+          "source": "Configured repository",
+          "matterOwner": "Taylor Brooks"
+        },
+        {
+          "id": "contract-upload-004",
+          "state": "draft",
+          "batchRef": "CTR-BATCH-0713 — Priority Queue — Priority Queue",
+          "contractName": "Northstar SaaS Master Agreement — Priority Queue — Priority Queue",
+          "fileType": "Exhibit",
+          "source": "Local upload",
+          "matterOwner": "Morgan Chen"
+        },
+        {
+          "id": "contract-upload-005",
+          "state": "draft",
+          "batchRef": "CTR-BATCH-0713 — Operations Review — Operations Review",
+          "contractName": "Northstar SaaS Master Agreement — Operations Review — Operations Review",
+          "fileType": "Diligence file",
+          "source": "Manual record",
+          "matterOwner": "Riley Patel"
+        },
+        {
+          "id": "contract-upload-006",
+          "state": "draft",
+          "batchRef": "CTR-BATCH-0713 — Customer Request — Customer Request",
+          "contractName": "Northstar SaaS Master Agreement — Customer Request — Customer Request",
+          "fileType": "Contract",
+          "source": "Configured repository",
+          "matterOwner": "Casey Nguyen"
+        },
+        {
+          "id": "contract-upload-007",
+          "state": "draft",
+          "batchRef": "CTR-BATCH-0713 — Compliance Check — Compliance Check",
+          "contractName": "Northstar SaaS Master Agreement — Compliance Check — Compliance Check",
+          "fileType": "Amendment",
+          "source": "Local upload",
+          "matterOwner": "Cameron Diaz"
+        },
+        {
+          "id": "contract-upload-008",
+          "state": "draft",
+          "batchRef": "CTR-BATCH-0713 — Service Window — Service Window",
+          "contractName": "Northstar SaaS Master Agreement — Service Window — Service Window",
+          "fileType": "Schedule",
+          "source": "Manual record",
+          "matterOwner": "Drew Wilson"
+        },
+        {
+          "id": "contract-upload-009",
+          "state": "draft",
+          "batchRef": "CTR-BATCH-0713 — Quality Sample — Quality Sample",
+          "contractName": "Northstar SaaS Master Agreement — Quality Sample — Quality Sample",
+          "fileType": "Exhibit",
+          "source": "Configured repository",
+          "matterOwner": "Emerson Clark"
+        },
+        {
+          "id": "contract-upload-010",
+          "state": "draft",
+          "batchRef": "CTR-BATCH-0713 — Management Review — Management Review",
+          "contractName": "Northstar SaaS Master Agreement — Management Review — Management Review",
+          "fileType": "Diligence file",
+          "source": "Local upload",
+          "matterOwner": "Hayden Kim"
+        },
+        {
+          "id": "contract-upload-011",
+          "state": "draft",
+          "batchRef": "CTR-BATCH-0713 — Exception Follow-up — Exception Follow-up",
+          "contractName": "Northstar SaaS Master Agreement — Exception Follow-up — Exception Follow-up",
+          "fileType": "Contract",
+          "source": "Manual record",
+          "matterOwner": "Jamie Rivera"
+        },
+        {
+          "id": "contract-upload-012",
+          "state": "draft",
+          "batchRef": "CTR-BATCH-0713 — Evidence Package — Evidence Package",
+          "contractName": "Northstar SaaS Master Agreement — Evidence Package — Evidence Package",
+          "fileType": "Amendment",
+          "source": "Configured repository",
+          "matterOwner": "Kai Thompson"
+        },
+        {
+          "id": "contract-upload-013",
+          "state": "draft",
+          "batchRef": "CTR-BATCH-0713 — Planning Cycle — Planning Cycle",
+          "contractName": "Northstar SaaS Master Agreement — Planning Cycle — Planning Cycle",
+          "fileType": "Schedule",
+          "source": "Local upload",
+          "matterOwner": "Logan Shah"
+        },
+        {
+          "id": "contract-upload-014",
+          "state": "draft",
+          "batchRef": "CTR-BATCH-0713 — Performance Review — Performance Review",
+          "contractName": "Northstar SaaS Master Agreement — Performance Review — Performance Review",
+          "fileType": "Exhibit",
+          "source": "Manual record",
+          "matterOwner": "Parker Evans"
+        },
+        {
+          "id": "contract-upload-015",
+          "state": "draft",
+          "batchRef": "CTR-BATCH-0713 — Final Verification — Final Verification",
+          "contractName": "Northstar SaaS Master Agreement — Final Verification — Final Verification",
+          "fileType": "Diligence file",
+          "source": "Configured repository",
+          "matterOwner": "Quinn Murphy"
+        }
+      ]
     },
     {
-      "id": "clause-extraction", "title": "Clause Extraction Review", "description": "Extract clause types, section references, risky language, obligations, and negotiation positions for legal validation.",
-      "fields": [{"key":"contractRef","label":"Contract Reference","type":"text","required":true},{"key":"clauseScope","label":"Clause Scope","type":"select","required":true,"options":["All clauses","Liability","Privacy","Termination","Renewal","Commercial"]},{"key":"extractionMode","label":"Extraction Mode","type":"select","required":true,"options":["Local rules","Manual review","Configured AI provider"]},{"key":"materialityThreshold","label":"Materiality Threshold","type":"number","required":true},{"key":"reviewer","label":"Legal Reviewer","type":"text","required":true}],
-      "states": ["queued","extracting","findings-ready","review","accepted","correction-needed"],
-      "transitions": [{"id":"extract","label":"Extract Clauses","from":["queued","correction-needed"],"to":"extracting"},{"id":"findings","label":"Save Findings","from":["extracting"],"to":"findings-ready"},{"id":"review","label":"Start Review","from":["findings-ready"],"to":"review"},{"id":"accept","label":"Accept Extraction","from":["review"],"to":"accepted"},{"id":"correct","label":"Request Correction","from":["review"],"to":"correction-needed"}],
-      "seeds": [{"id":"clause-run-1001","state":"queued","contractRef":"CTR-2026-044","clauseScope":"All clauses","extractionMode":"Local rules","materialityThreshold":70,"reviewer":"Morgan Bell"}]
+      "id": "clause-extraction",
+      "title": "Clause Extraction Review",
+      "description": "Extract clause types, section references, risky language, obligations, and negotiation positions for legal validation.",
+      "fields": [
+        {
+          "key": "contractRef",
+          "label": "Contract Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "clauseScope",
+          "label": "Clause Scope",
+          "type": "select",
+          "required": true,
+          "options": [
+            "All clauses",
+            "Liability",
+            "Privacy",
+            "Termination",
+            "Renewal",
+            "Commercial"
+          ]
+        },
+        {
+          "key": "extractionMode",
+          "label": "Extraction Mode",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Local rules",
+            "Manual review",
+            "Configured AI provider"
+          ]
+        },
+        {
+          "key": "materialityThreshold",
+          "label": "Materiality Threshold",
+          "type": "number",
+          "required": true
+        },
+        {
+          "key": "reviewer",
+          "label": "Legal Reviewer",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "states": [
+        "queued",
+        "extracting",
+        "findings-ready",
+        "review",
+        "accepted",
+        "correction-needed"
+      ],
+      "transitions": [
+        {
+          "id": "extract",
+          "label": "Extract Clauses",
+          "from": [
+            "queued",
+            "correction-needed"
+          ],
+          "to": "extracting"
+        },
+        {
+          "id": "findings",
+          "label": "Save Findings",
+          "from": [
+            "extracting"
+          ],
+          "to": "findings-ready"
+        },
+        {
+          "id": "review",
+          "label": "Start Review",
+          "from": [
+            "findings-ready"
+          ],
+          "to": "review"
+        },
+        {
+          "id": "accept",
+          "label": "Accept Extraction",
+          "from": [
+            "review"
+          ],
+          "to": "accepted"
+        },
+        {
+          "id": "correct",
+          "label": "Request Correction",
+          "from": [
+            "review"
+          ],
+          "to": "correction-needed"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "clause-extraction-001",
+          "state": "queued",
+          "contractRef": "CTR-2026-044 — North Region — North Region",
+          "clauseScope": "All clauses",
+          "extractionMode": "Local rules",
+          "materialityThreshold": 70.0,
+          "reviewer": "Morgan Bell — North Region — North Region"
+        },
+        {
+          "id": "clause-extraction-002",
+          "state": "queued",
+          "contractRef": "CTR-2026-044 — Enterprise Account — Enterprise Account",
+          "clauseScope": "Liability",
+          "extractionMode": "Manual review",
+          "materialityThreshold": 72.0,
+          "reviewer": "Morgan Bell — Enterprise Account — Enterprise Account"
+        },
+        {
+          "id": "clause-extraction-003",
+          "state": "queued",
+          "contractRef": "CTR-2026-044 — Quarterly Cycle — Quarterly Cycle",
+          "clauseScope": "Privacy",
+          "extractionMode": "Configured AI provider",
+          "materialityThreshold": 74.0,
+          "reviewer": "Morgan Bell — Quarterly Cycle — Quarterly Cycle"
+        },
+        {
+          "id": "clause-extraction-004",
+          "state": "queued",
+          "contractRef": "CTR-2026-044 — Priority Queue — Priority Queue",
+          "clauseScope": "Termination",
+          "extractionMode": "Local rules",
+          "materialityThreshold": 76.0,
+          "reviewer": "Morgan Bell — Priority Queue — Priority Queue"
+        },
+        {
+          "id": "clause-extraction-005",
+          "state": "queued",
+          "contractRef": "CTR-2026-044 — Operations Review — Operations Review",
+          "clauseScope": "Renewal",
+          "extractionMode": "Manual review",
+          "materialityThreshold": 78.0,
+          "reviewer": "Morgan Bell — Operations Review — Operations Review"
+        },
+        {
+          "id": "clause-extraction-006",
+          "state": "queued",
+          "contractRef": "CTR-2026-044 — Customer Request — Customer Request",
+          "clauseScope": "Commercial",
+          "extractionMode": "Configured AI provider",
+          "materialityThreshold": 80.0,
+          "reviewer": "Morgan Bell — Customer Request — Customer Request"
+        },
+        {
+          "id": "clause-extraction-007",
+          "state": "queued",
+          "contractRef": "CTR-2026-044 — Compliance Check — Compliance Check",
+          "clauseScope": "All clauses",
+          "extractionMode": "Local rules",
+          "materialityThreshold": 82.0,
+          "reviewer": "Morgan Bell — Compliance Check — Compliance Check"
+        },
+        {
+          "id": "clause-extraction-008",
+          "state": "queued",
+          "contractRef": "CTR-2026-044 — Service Window — Service Window",
+          "clauseScope": "Liability",
+          "extractionMode": "Manual review",
+          "materialityThreshold": 84.0,
+          "reviewer": "Morgan Bell — Service Window — Service Window"
+        },
+        {
+          "id": "clause-extraction-009",
+          "state": "queued",
+          "contractRef": "CTR-2026-044 — Quality Sample — Quality Sample",
+          "clauseScope": "Privacy",
+          "extractionMode": "Configured AI provider",
+          "materialityThreshold": 86.0,
+          "reviewer": "Morgan Bell — Quality Sample — Quality Sample"
+        },
+        {
+          "id": "clause-extraction-010",
+          "state": "queued",
+          "contractRef": "CTR-2026-044 — Management Review — Management Review",
+          "clauseScope": "Termination",
+          "extractionMode": "Local rules",
+          "materialityThreshold": 88.0,
+          "reviewer": "Morgan Bell — Management Review — Management Review"
+        },
+        {
+          "id": "clause-extraction-011",
+          "state": "queued",
+          "contractRef": "CTR-2026-044 — Exception Follow-up — Exception Follow-up",
+          "clauseScope": "Renewal",
+          "extractionMode": "Manual review",
+          "materialityThreshold": 90.0,
+          "reviewer": "Morgan Bell — Exception Follow-up — Exception Follow-up"
+        },
+        {
+          "id": "clause-extraction-012",
+          "state": "queued",
+          "contractRef": "CTR-2026-044 — Evidence Package — Evidence Package",
+          "clauseScope": "Commercial",
+          "extractionMode": "Configured AI provider",
+          "materialityThreshold": 92.0,
+          "reviewer": "Morgan Bell — Evidence Package — Evidence Package"
+        },
+        {
+          "id": "clause-extraction-013",
+          "state": "queued",
+          "contractRef": "CTR-2026-044 — Planning Cycle — Planning Cycle",
+          "clauseScope": "All clauses",
+          "extractionMode": "Local rules",
+          "materialityThreshold": 94.0,
+          "reviewer": "Morgan Bell — Planning Cycle — Planning Cycle"
+        },
+        {
+          "id": "clause-extraction-014",
+          "state": "queued",
+          "contractRef": "CTR-2026-044 — Performance Review — Performance Review",
+          "clauseScope": "Liability",
+          "extractionMode": "Manual review",
+          "materialityThreshold": 96.0,
+          "reviewer": "Morgan Bell — Performance Review — Performance Review"
+        },
+        {
+          "id": "clause-extraction-015",
+          "state": "queued",
+          "contractRef": "CTR-2026-044 — Final Verification — Final Verification",
+          "clauseScope": "Privacy",
+          "extractionMode": "Configured AI provider",
+          "materialityThreshold": 98.0,
+          "reviewer": "Morgan Bell — Final Verification — Final Verification"
+        }
+      ]
     },
     {
-      "id": "risk-matrix", "title": "Contract Risk Matrix", "description": "Score legal, financial, operational, privacy, renewal, and compliance risks with an accountable reviewer.",
-      "fields": [{"key":"contractRef","label":"Contract Reference","type":"text","required":true},{"key":"riskScope","label":"Risk Scope","type":"select","required":true,"options":["Legal","Financial","Operational","Privacy","Renewal","Full matrix"]},{"key":"scoringMode","label":"Scoring Mode","type":"select","required":true,"options":["Local rubric","Manual assessment","Configured AI provider"]},{"key":"highRiskThreshold","label":"High-Risk Threshold","type":"number","required":true},{"key":"riskOwner","label":"Risk Owner","type":"text","required":true}],
-      "states": ["configured","scoring","review","approved","rework"],
-      "transitions": [{"id":"score","label":"Score Contract","from":["configured","rework"],"to":"scoring"},{"id":"review","label":"Review Matrix","from":["scoring"],"to":"review"},{"id":"approve","label":"Approve Matrix","from":["review"],"to":"approved"},{"id":"rework","label":"Request Rework","from":["review"],"to":"rework"}],
-      "seeds": [{"id":"risk-matrix-1001","state":"configured","contractRef":"CTR-2026-044","riskScope":"Full matrix","scoringMode":"Local rubric","highRiskThreshold":75,"riskOwner":"Taylor Grant"}]
+      "id": "risk-matrix",
+      "title": "Contract Risk Matrix",
+      "description": "Score legal, financial, operational, privacy, renewal, and compliance risks with an accountable reviewer.",
+      "fields": [
+        {
+          "key": "contractRef",
+          "label": "Contract Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "riskScope",
+          "label": "Risk Scope",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Legal",
+            "Financial",
+            "Operational",
+            "Privacy",
+            "Renewal",
+            "Full matrix"
+          ]
+        },
+        {
+          "key": "scoringMode",
+          "label": "Scoring Mode",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Local rubric",
+            "Manual assessment",
+            "Configured AI provider"
+          ]
+        },
+        {
+          "key": "highRiskThreshold",
+          "label": "High-Risk Threshold",
+          "type": "number",
+          "required": true
+        },
+        {
+          "key": "riskOwner",
+          "label": "Risk Owner",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "states": [
+        "configured",
+        "scoring",
+        "review",
+        "approved",
+        "rework"
+      ],
+      "transitions": [
+        {
+          "id": "score",
+          "label": "Score Contract",
+          "from": [
+            "configured",
+            "rework"
+          ],
+          "to": "scoring"
+        },
+        {
+          "id": "review",
+          "label": "Review Matrix",
+          "from": [
+            "scoring"
+          ],
+          "to": "review"
+        },
+        {
+          "id": "approve",
+          "label": "Approve Matrix",
+          "from": [
+            "review"
+          ],
+          "to": "approved"
+        },
+        {
+          "id": "rework",
+          "label": "Request Rework",
+          "from": [
+            "review"
+          ],
+          "to": "rework"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "risk-matrix-001",
+          "state": "configured",
+          "contractRef": "CTR-2026-044 — North Region — North Region",
+          "riskScope": "Legal",
+          "scoringMode": "Local rubric",
+          "highRiskThreshold": 75.0,
+          "riskOwner": "Avery Morgan"
+        },
+        {
+          "id": "risk-matrix-002",
+          "state": "configured",
+          "contractRef": "CTR-2026-044 — Enterprise Account — Enterprise Account",
+          "riskScope": "Financial",
+          "scoringMode": "Manual assessment",
+          "highRiskThreshold": 77.0,
+          "riskOwner": "Jordan Lee"
+        },
+        {
+          "id": "risk-matrix-003",
+          "state": "configured",
+          "contractRef": "CTR-2026-044 — Quarterly Cycle — Quarterly Cycle",
+          "riskScope": "Operational",
+          "scoringMode": "Configured AI provider",
+          "highRiskThreshold": 79.0,
+          "riskOwner": "Taylor Brooks"
+        },
+        {
+          "id": "risk-matrix-004",
+          "state": "configured",
+          "contractRef": "CTR-2026-044 — Priority Queue — Priority Queue",
+          "riskScope": "Privacy",
+          "scoringMode": "Local rubric",
+          "highRiskThreshold": 81.0,
+          "riskOwner": "Morgan Chen"
+        },
+        {
+          "id": "risk-matrix-005",
+          "state": "configured",
+          "contractRef": "CTR-2026-044 — Operations Review — Operations Review",
+          "riskScope": "Renewal",
+          "scoringMode": "Manual assessment",
+          "highRiskThreshold": 83.0,
+          "riskOwner": "Riley Patel"
+        },
+        {
+          "id": "risk-matrix-006",
+          "state": "configured",
+          "contractRef": "CTR-2026-044 — Customer Request — Customer Request",
+          "riskScope": "Full matrix",
+          "scoringMode": "Configured AI provider",
+          "highRiskThreshold": 85.0,
+          "riskOwner": "Casey Nguyen"
+        },
+        {
+          "id": "risk-matrix-007",
+          "state": "configured",
+          "contractRef": "CTR-2026-044 — Compliance Check — Compliance Check",
+          "riskScope": "Legal",
+          "scoringMode": "Local rubric",
+          "highRiskThreshold": 87.0,
+          "riskOwner": "Cameron Diaz"
+        },
+        {
+          "id": "risk-matrix-008",
+          "state": "configured",
+          "contractRef": "CTR-2026-044 — Service Window — Service Window",
+          "riskScope": "Financial",
+          "scoringMode": "Manual assessment",
+          "highRiskThreshold": 89.0,
+          "riskOwner": "Drew Wilson"
+        },
+        {
+          "id": "risk-matrix-009",
+          "state": "configured",
+          "contractRef": "CTR-2026-044 — Quality Sample — Quality Sample",
+          "riskScope": "Operational",
+          "scoringMode": "Configured AI provider",
+          "highRiskThreshold": 91.0,
+          "riskOwner": "Emerson Clark"
+        },
+        {
+          "id": "risk-matrix-010",
+          "state": "configured",
+          "contractRef": "CTR-2026-044 — Management Review — Management Review",
+          "riskScope": "Privacy",
+          "scoringMode": "Local rubric",
+          "highRiskThreshold": 93.0,
+          "riskOwner": "Hayden Kim"
+        },
+        {
+          "id": "risk-matrix-011",
+          "state": "configured",
+          "contractRef": "CTR-2026-044 — Exception Follow-up — Exception Follow-up",
+          "riskScope": "Renewal",
+          "scoringMode": "Manual assessment",
+          "highRiskThreshold": 95.0,
+          "riskOwner": "Jamie Rivera"
+        },
+        {
+          "id": "risk-matrix-012",
+          "state": "configured",
+          "contractRef": "CTR-2026-044 — Evidence Package — Evidence Package",
+          "riskScope": "Full matrix",
+          "scoringMode": "Configured AI provider",
+          "highRiskThreshold": 97.0,
+          "riskOwner": "Kai Thompson"
+        },
+        {
+          "id": "risk-matrix-013",
+          "state": "configured",
+          "contractRef": "CTR-2026-044 — Planning Cycle — Planning Cycle",
+          "riskScope": "Legal",
+          "scoringMode": "Local rubric",
+          "highRiskThreshold": 99.0,
+          "riskOwner": "Logan Shah"
+        },
+        {
+          "id": "risk-matrix-014",
+          "state": "configured",
+          "contractRef": "CTR-2026-044 — Performance Review — Performance Review",
+          "riskScope": "Financial",
+          "scoringMode": "Manual assessment",
+          "highRiskThreshold": 101.0,
+          "riskOwner": "Parker Evans"
+        },
+        {
+          "id": "risk-matrix-015",
+          "state": "configured",
+          "contractRef": "CTR-2026-044 — Final Verification — Final Verification",
+          "riskScope": "Operational",
+          "scoringMode": "Configured AI provider",
+          "highRiskThreshold": 103.0,
+          "riskOwner": "Quinn Murphy"
+        }
+      ]
     },
     {
-      "id": "redline-suggestions", "title": "Redline Suggestion Approval", "description": "Draft alternative language, fallback positions, and negotiation rationale without applying changes until counsel approves.",
-      "fields": [{"key":"clauseRef","label":"Clause Reference","type":"text","required":true},{"key":"currentLanguage","label":"Current Language","type":"textarea","required":true},{"key":"targetPosition","label":"Target Position","type":"textarea","required":true},{"key":"generationMode","label":"Drafting Mode","type":"select","required":true,"options":["Local playbook","Manual draft","Configured AI provider"]},{"key":"approver","label":"Counsel Approver","type":"text","required":true}],
-      "states": ["requested","drafted","counsel-review","approved","rejected","exported"],
-      "transitions": [{"id":"draft","label":"Draft Redline","from":["requested","rejected"],"to":"drafted"},{"id":"review","label":"Submit to Counsel","from":["drafted"],"to":"counsel-review"},{"id":"approve","label":"Approve Language","from":["counsel-review"],"to":"approved"},{"id":"reject","label":"Reject Language","from":["counsel-review"],"to":"rejected"},{"id":"export","label":"Export Redline","from":["approved"],"to":"exported"}],
-      "seeds": [{"id":"redline-1001","state":"requested","clauseRef":"CTR-2026-044-SEC8.2","currentLanguage":"Customer indemnifies provider for all third-party claims.","targetPosition":"Mutual, fault-based indemnity with a defined claims process.","generationMode":"Local playbook","approver":"Alex Monroe"}]
+      "id": "redline-suggestions",
+      "title": "Redline Suggestion Approval",
+      "description": "Draft alternative language, fallback positions, and negotiation rationale without applying changes until counsel approves.",
+      "fields": [
+        {
+          "key": "clauseRef",
+          "label": "Clause Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "currentLanguage",
+          "label": "Current Language",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "targetPosition",
+          "label": "Target Position",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "generationMode",
+          "label": "Drafting Mode",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Local playbook",
+            "Manual draft",
+            "Configured AI provider"
+          ]
+        },
+        {
+          "key": "approver",
+          "label": "Counsel Approver",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "states": [
+        "requested",
+        "drafted",
+        "counsel-review",
+        "approved",
+        "rejected",
+        "exported"
+      ],
+      "transitions": [
+        {
+          "id": "draft",
+          "label": "Draft Redline",
+          "from": [
+            "requested",
+            "rejected"
+          ],
+          "to": "drafted"
+        },
+        {
+          "id": "review",
+          "label": "Submit to Counsel",
+          "from": [
+            "drafted"
+          ],
+          "to": "counsel-review"
+        },
+        {
+          "id": "approve",
+          "label": "Approve Language",
+          "from": [
+            "counsel-review"
+          ],
+          "to": "approved"
+        },
+        {
+          "id": "reject",
+          "label": "Reject Language",
+          "from": [
+            "counsel-review"
+          ],
+          "to": "rejected"
+        },
+        {
+          "id": "export",
+          "label": "Export Redline",
+          "from": [
+            "approved"
+          ],
+          "to": "exported"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "redline-suggestions-001",
+          "state": "requested",
+          "clauseRef": "CTR-2026-044-SEC8.2 — North Region — North Region",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — North Region — North Region",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — North Region — North Region",
+          "generationMode": "Local playbook",
+          "approver": "Alex Monroe — North Region — North Region"
+        },
+        {
+          "id": "redline-suggestions-002",
+          "state": "requested",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Enterprise Account — Enterprise Account",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Enterprise Account — Enterprise Account",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Enterprise Account — Enterprise Account",
+          "generationMode": "Manual draft",
+          "approver": "Alex Monroe — Enterprise Account — Enterprise Account"
+        },
+        {
+          "id": "redline-suggestions-003",
+          "state": "requested",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Quarterly Cycle — Quarterly Cycle",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Quarterly Cycle — Quarterly Cycle",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Quarterly Cycle — Quarterly Cycle",
+          "generationMode": "Configured AI provider",
+          "approver": "Alex Monroe — Quarterly Cycle — Quarterly Cycle"
+        },
+        {
+          "id": "redline-suggestions-004",
+          "state": "requested",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Priority Queue — Priority Queue",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Priority Queue — Priority Queue",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Priority Queue — Priority Queue",
+          "generationMode": "Local playbook",
+          "approver": "Alex Monroe — Priority Queue — Priority Queue"
+        },
+        {
+          "id": "redline-suggestions-005",
+          "state": "requested",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Operations Review — Operations Review",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Operations Review — Operations Review",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Operations Review — Operations Review",
+          "generationMode": "Manual draft",
+          "approver": "Alex Monroe — Operations Review — Operations Review"
+        },
+        {
+          "id": "redline-suggestions-006",
+          "state": "requested",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Customer Request — Customer Request",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Customer Request — Customer Request",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Customer Request — Customer Request",
+          "generationMode": "Configured AI provider",
+          "approver": "Alex Monroe — Customer Request — Customer Request"
+        },
+        {
+          "id": "redline-suggestions-007",
+          "state": "requested",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Compliance Check — Compliance Check",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Compliance Check — Compliance Check",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Compliance Check — Compliance Check",
+          "generationMode": "Local playbook",
+          "approver": "Alex Monroe — Compliance Check — Compliance Check"
+        },
+        {
+          "id": "redline-suggestions-008",
+          "state": "requested",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Service Window — Service Window",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Service Window — Service Window",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Service Window — Service Window",
+          "generationMode": "Manual draft",
+          "approver": "Alex Monroe — Service Window — Service Window"
+        },
+        {
+          "id": "redline-suggestions-009",
+          "state": "requested",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Quality Sample — Quality Sample",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Quality Sample — Quality Sample",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Quality Sample — Quality Sample",
+          "generationMode": "Configured AI provider",
+          "approver": "Alex Monroe — Quality Sample — Quality Sample"
+        },
+        {
+          "id": "redline-suggestions-010",
+          "state": "requested",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Management Review — Management Review",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Management Review — Management Review",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Management Review — Management Review",
+          "generationMode": "Local playbook",
+          "approver": "Alex Monroe — Management Review — Management Review"
+        },
+        {
+          "id": "redline-suggestions-011",
+          "state": "requested",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Exception Follow-up — Exception Follow-up",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Exception Follow-up — Exception Follow-up",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Exception Follow-up — Exception Follow-up",
+          "generationMode": "Manual draft",
+          "approver": "Alex Monroe — Exception Follow-up — Exception Follow-up"
+        },
+        {
+          "id": "redline-suggestions-012",
+          "state": "requested",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Evidence Package — Evidence Package",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Evidence Package — Evidence Package",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Evidence Package — Evidence Package",
+          "generationMode": "Configured AI provider",
+          "approver": "Alex Monroe — Evidence Package — Evidence Package"
+        },
+        {
+          "id": "redline-suggestions-013",
+          "state": "requested",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Planning Cycle — Planning Cycle",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Planning Cycle — Planning Cycle",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Planning Cycle — Planning Cycle",
+          "generationMode": "Local playbook",
+          "approver": "Alex Monroe — Planning Cycle — Planning Cycle"
+        },
+        {
+          "id": "redline-suggestions-014",
+          "state": "requested",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Performance Review — Performance Review",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Performance Review — Performance Review",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Performance Review — Performance Review",
+          "generationMode": "Manual draft",
+          "approver": "Alex Monroe — Performance Review — Performance Review"
+        },
+        {
+          "id": "redline-suggestions-015",
+          "state": "requested",
+          "clauseRef": "CTR-2026-044-SEC8.2 — Final Verification — Final Verification",
+          "currentLanguage": "Customer indemnifies provider for all third-party claims. — Final Verification — Final Verification",
+          "targetPosition": "Mutual, fault-based indemnity with a defined claims process. — Final Verification — Final Verification",
+          "generationMode": "Configured AI provider",
+          "approver": "Alex Monroe — Final Verification — Final Verification"
+        }
+      ]
     },
     {
-      "id": "diligence-checklist", "title": "Diligence Checklist", "description": "Track diligence requests, owners, source documents, exceptions, due dates, and reviewer signoff.",
-      "fields": [{"key":"dealRef","label":"Deal Reference","type":"text","required":true},{"key":"request","label":"Diligence Request","type":"textarea","required":true},{"key":"owner","label":"Item Owner","type":"text","required":true},{"key":"dueDate","label":"Due Date","type":"date","required":true},{"key":"sourceDocument","label":"Source Document","type":"text","required":true}],
-      "states": ["open","in-progress","submitted","exception","signed-off"],
-      "transitions": [{"id":"start","label":"Start Item","from":["open","exception"],"to":"in-progress"},{"id":"submit","label":"Submit Evidence","from":["in-progress"],"to":"submitted"},{"id":"exception","label":"Record Exception","from":["submitted"],"to":"exception"},{"id":"signoff","label":"Reviewer Signoff","from":["submitted"],"to":"signed-off"}],
-      "seeds": [{"id":"diligence-1001","state":"open","dealRef":"DEAL-2026-019","request":"Provide the current privacy policy and latest security assessment.","owner":"Dana Scott","dueDate":"2026-07-22","sourceDocument":"Evidence room / Security"}]
+      "id": "diligence-checklist",
+      "title": "Diligence Checklist",
+      "description": "Track diligence requests, owners, source documents, exceptions, due dates, and reviewer signoff.",
+      "fields": [
+        {
+          "key": "dealRef",
+          "label": "Deal Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "request",
+          "label": "Diligence Request",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "owner",
+          "label": "Item Owner",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "dueDate",
+          "label": "Due Date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "sourceDocument",
+          "label": "Source Document",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "states": [
+        "open",
+        "in-progress",
+        "submitted",
+        "exception",
+        "signed-off"
+      ],
+      "transitions": [
+        {
+          "id": "start",
+          "label": "Start Item",
+          "from": [
+            "open",
+            "exception"
+          ],
+          "to": "in-progress"
+        },
+        {
+          "id": "submit",
+          "label": "Submit Evidence",
+          "from": [
+            "in-progress"
+          ],
+          "to": "submitted"
+        },
+        {
+          "id": "exception",
+          "label": "Record Exception",
+          "from": [
+            "submitted"
+          ],
+          "to": "exception"
+        },
+        {
+          "id": "signoff",
+          "label": "Reviewer Signoff",
+          "from": [
+            "submitted"
+          ],
+          "to": "signed-off"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "diligence-checklist-001",
+          "state": "open",
+          "dealRef": "DEAL-2026-019 — North Region — North Region",
+          "request": "Provide the current privacy policy and latest security assessment. — North Region — North Region",
+          "owner": "Avery Morgan",
+          "dueDate": "2026-07-22",
+          "sourceDocument": "Evidence room / Security — North Region — North Region"
+        },
+        {
+          "id": "diligence-checklist-002",
+          "state": "open",
+          "dealRef": "DEAL-2026-019 — Enterprise Account — Enterprise Account",
+          "request": "Provide the current privacy policy and latest security assessment. — Enterprise Account — Enterprise Account",
+          "owner": "Jordan Lee",
+          "dueDate": "2026-07-24",
+          "sourceDocument": "Evidence room / Security — Enterprise Account — Enterprise Account"
+        },
+        {
+          "id": "diligence-checklist-003",
+          "state": "open",
+          "dealRef": "DEAL-2026-019 — Quarterly Cycle — Quarterly Cycle",
+          "request": "Provide the current privacy policy and latest security assessment. — Quarterly Cycle — Quarterly Cycle",
+          "owner": "Taylor Brooks",
+          "dueDate": "2026-07-26",
+          "sourceDocument": "Evidence room / Security — Quarterly Cycle — Quarterly Cycle"
+        },
+        {
+          "id": "diligence-checklist-004",
+          "state": "open",
+          "dealRef": "DEAL-2026-019 — Priority Queue — Priority Queue",
+          "request": "Provide the current privacy policy and latest security assessment. — Priority Queue — Priority Queue",
+          "owner": "Morgan Chen",
+          "dueDate": "2026-07-28",
+          "sourceDocument": "Evidence room / Security — Priority Queue — Priority Queue"
+        },
+        {
+          "id": "diligence-checklist-005",
+          "state": "open",
+          "dealRef": "DEAL-2026-019 — Operations Review — Operations Review",
+          "request": "Provide the current privacy policy and latest security assessment. — Operations Review — Operations Review",
+          "owner": "Riley Patel",
+          "dueDate": "2026-07-30",
+          "sourceDocument": "Evidence room / Security — Operations Review — Operations Review"
+        },
+        {
+          "id": "diligence-checklist-006",
+          "state": "open",
+          "dealRef": "DEAL-2026-019 — Customer Request — Customer Request",
+          "request": "Provide the current privacy policy and latest security assessment. — Customer Request — Customer Request",
+          "owner": "Casey Nguyen",
+          "dueDate": "2026-08-01",
+          "sourceDocument": "Evidence room / Security — Customer Request — Customer Request"
+        },
+        {
+          "id": "diligence-checklist-007",
+          "state": "open",
+          "dealRef": "DEAL-2026-019 — Compliance Check — Compliance Check",
+          "request": "Provide the current privacy policy and latest security assessment. — Compliance Check — Compliance Check",
+          "owner": "Cameron Diaz",
+          "dueDate": "2026-08-03",
+          "sourceDocument": "Evidence room / Security — Compliance Check — Compliance Check"
+        },
+        {
+          "id": "diligence-checklist-008",
+          "state": "open",
+          "dealRef": "DEAL-2026-019 — Service Window — Service Window",
+          "request": "Provide the current privacy policy and latest security assessment. — Service Window — Service Window",
+          "owner": "Drew Wilson",
+          "dueDate": "2026-08-05",
+          "sourceDocument": "Evidence room / Security — Service Window — Service Window"
+        },
+        {
+          "id": "diligence-checklist-009",
+          "state": "open",
+          "dealRef": "DEAL-2026-019 — Quality Sample — Quality Sample",
+          "request": "Provide the current privacy policy and latest security assessment. — Quality Sample — Quality Sample",
+          "owner": "Emerson Clark",
+          "dueDate": "2026-08-07",
+          "sourceDocument": "Evidence room / Security — Quality Sample — Quality Sample"
+        },
+        {
+          "id": "diligence-checklist-010",
+          "state": "open",
+          "dealRef": "DEAL-2026-019 — Management Review — Management Review",
+          "request": "Provide the current privacy policy and latest security assessment. — Management Review — Management Review",
+          "owner": "Hayden Kim",
+          "dueDate": "2026-08-09",
+          "sourceDocument": "Evidence room / Security — Management Review — Management Review"
+        },
+        {
+          "id": "diligence-checklist-011",
+          "state": "open",
+          "dealRef": "DEAL-2026-019 — Exception Follow-up — Exception Follow-up",
+          "request": "Provide the current privacy policy and latest security assessment. — Exception Follow-up — Exception Follow-up",
+          "owner": "Jamie Rivera",
+          "dueDate": "2026-08-11",
+          "sourceDocument": "Evidence room / Security — Exception Follow-up — Exception Follow-up"
+        },
+        {
+          "id": "diligence-checklist-012",
+          "state": "open",
+          "dealRef": "DEAL-2026-019 — Evidence Package — Evidence Package",
+          "request": "Provide the current privacy policy and latest security assessment. — Evidence Package — Evidence Package",
+          "owner": "Kai Thompson",
+          "dueDate": "2026-08-13",
+          "sourceDocument": "Evidence room / Security — Evidence Package — Evidence Package"
+        },
+        {
+          "id": "diligence-checklist-013",
+          "state": "open",
+          "dealRef": "DEAL-2026-019 — Planning Cycle — Planning Cycle",
+          "request": "Provide the current privacy policy and latest security assessment. — Planning Cycle — Planning Cycle",
+          "owner": "Logan Shah",
+          "dueDate": "2026-08-15",
+          "sourceDocument": "Evidence room / Security — Planning Cycle — Planning Cycle"
+        },
+        {
+          "id": "diligence-checklist-014",
+          "state": "open",
+          "dealRef": "DEAL-2026-019 — Performance Review — Performance Review",
+          "request": "Provide the current privacy policy and latest security assessment. — Performance Review — Performance Review",
+          "owner": "Parker Evans",
+          "dueDate": "2026-08-17",
+          "sourceDocument": "Evidence room / Security — Performance Review — Performance Review"
+        },
+        {
+          "id": "diligence-checklist-015",
+          "state": "open",
+          "dealRef": "DEAL-2026-019 — Final Verification — Final Verification",
+          "request": "Provide the current privacy policy and latest security assessment. — Final Verification — Final Verification",
+          "owner": "Quinn Murphy",
+          "dueDate": "2026-08-19",
+          "sourceDocument": "Evidence room / Security — Final Verification — Final Verification"
+        }
+      ]
     },
     {
-      "id": "obligation-tracker", "title": "Contract Obligation Tracking", "description": "Assign obligations, due dates, recurring requirements, evidence, and escalation paths.",
-      "fields": [{"key":"contractRef","label":"Contract Reference","type":"text","required":true},{"key":"obligation","label":"Obligation","type":"textarea","required":true},{"key":"owner","label":"Obligation Owner","type":"text","required":true},{"key":"dueDate","label":"Next Due Date","type":"date","required":true},{"key":"recurrence","label":"Recurrence","type":"select","required":true,"options":["One-time","Monthly","Quarterly","Annual","Event-driven"]}],
-      "states": ["scheduled","due","evidence-submitted","verified","overdue","escalated"],
-      "transitions": [{"id":"due","label":"Mark Due","from":["scheduled"],"to":"due"},{"id":"submit","label":"Submit Evidence","from":["due","overdue"],"to":"evidence-submitted"},{"id":"verify","label":"Verify Completion","from":["evidence-submitted"],"to":"verified"},{"id":"overdue","label":"Mark Overdue","from":["due"],"to":"overdue"},{"id":"escalate","label":"Escalate Obligation","from":["overdue"],"to":"escalated"}],
-      "seeds": [{"id":"obligation-1001","state":"scheduled","contractRef":"CTR-2026-044","obligation":"Deliver quarterly uptime and incident report.","owner":"Vendor Management","dueDate":"2026-09-30","recurrence":"Quarterly"}]
+      "id": "obligation-tracker",
+      "title": "Contract Obligation Tracking",
+      "description": "Assign obligations, due dates, recurring requirements, evidence, and escalation paths.",
+      "fields": [
+        {
+          "key": "contractRef",
+          "label": "Contract Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "obligation",
+          "label": "Obligation",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "owner",
+          "label": "Obligation Owner",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "dueDate",
+          "label": "Next Due Date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "recurrence",
+          "label": "Recurrence",
+          "type": "select",
+          "required": true,
+          "options": [
+            "One-time",
+            "Monthly",
+            "Quarterly",
+            "Annual",
+            "Event-driven"
+          ]
+        }
+      ],
+      "states": [
+        "scheduled",
+        "due",
+        "evidence-submitted",
+        "verified",
+        "overdue",
+        "escalated"
+      ],
+      "transitions": [
+        {
+          "id": "due",
+          "label": "Mark Due",
+          "from": [
+            "scheduled"
+          ],
+          "to": "due"
+        },
+        {
+          "id": "submit",
+          "label": "Submit Evidence",
+          "from": [
+            "due",
+            "overdue"
+          ],
+          "to": "evidence-submitted"
+        },
+        {
+          "id": "verify",
+          "label": "Verify Completion",
+          "from": [
+            "evidence-submitted"
+          ],
+          "to": "verified"
+        },
+        {
+          "id": "overdue",
+          "label": "Mark Overdue",
+          "from": [
+            "due"
+          ],
+          "to": "overdue"
+        },
+        {
+          "id": "escalate",
+          "label": "Escalate Obligation",
+          "from": [
+            "overdue"
+          ],
+          "to": "escalated"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "obligation-tracker-001",
+          "state": "scheduled",
+          "contractRef": "CTR-2026-044 — North Region — North Region",
+          "obligation": "Deliver quarterly uptime and incident report. — North Region — North Region",
+          "owner": "Avery Morgan",
+          "dueDate": "2026-09-30",
+          "recurrence": "One-time"
+        },
+        {
+          "id": "obligation-tracker-002",
+          "state": "scheduled",
+          "contractRef": "CTR-2026-044 — Enterprise Account — Enterprise Account",
+          "obligation": "Deliver quarterly uptime and incident report. — Enterprise Account — Enterprise Account",
+          "owner": "Jordan Lee",
+          "dueDate": "2026-10-02",
+          "recurrence": "Monthly"
+        },
+        {
+          "id": "obligation-tracker-003",
+          "state": "scheduled",
+          "contractRef": "CTR-2026-044 — Quarterly Cycle — Quarterly Cycle",
+          "obligation": "Deliver quarterly uptime and incident report. — Quarterly Cycle — Quarterly Cycle",
+          "owner": "Taylor Brooks",
+          "dueDate": "2026-10-04",
+          "recurrence": "Quarterly"
+        },
+        {
+          "id": "obligation-tracker-004",
+          "state": "scheduled",
+          "contractRef": "CTR-2026-044 — Priority Queue — Priority Queue",
+          "obligation": "Deliver quarterly uptime and incident report. — Priority Queue — Priority Queue",
+          "owner": "Morgan Chen",
+          "dueDate": "2026-10-06",
+          "recurrence": "Annual"
+        },
+        {
+          "id": "obligation-tracker-005",
+          "state": "scheduled",
+          "contractRef": "CTR-2026-044 — Operations Review — Operations Review",
+          "obligation": "Deliver quarterly uptime and incident report. — Operations Review — Operations Review",
+          "owner": "Riley Patel",
+          "dueDate": "2026-10-08",
+          "recurrence": "Event-driven"
+        },
+        {
+          "id": "obligation-tracker-006",
+          "state": "scheduled",
+          "contractRef": "CTR-2026-044 — Customer Request — Customer Request",
+          "obligation": "Deliver quarterly uptime and incident report. — Customer Request — Customer Request",
+          "owner": "Casey Nguyen",
+          "dueDate": "2026-10-10",
+          "recurrence": "One-time"
+        },
+        {
+          "id": "obligation-tracker-007",
+          "state": "scheduled",
+          "contractRef": "CTR-2026-044 — Compliance Check — Compliance Check",
+          "obligation": "Deliver quarterly uptime and incident report. — Compliance Check — Compliance Check",
+          "owner": "Cameron Diaz",
+          "dueDate": "2026-10-12",
+          "recurrence": "Monthly"
+        },
+        {
+          "id": "obligation-tracker-008",
+          "state": "scheduled",
+          "contractRef": "CTR-2026-044 — Service Window — Service Window",
+          "obligation": "Deliver quarterly uptime and incident report. — Service Window — Service Window",
+          "owner": "Drew Wilson",
+          "dueDate": "2026-10-14",
+          "recurrence": "Quarterly"
+        },
+        {
+          "id": "obligation-tracker-009",
+          "state": "scheduled",
+          "contractRef": "CTR-2026-044 — Quality Sample — Quality Sample",
+          "obligation": "Deliver quarterly uptime and incident report. — Quality Sample — Quality Sample",
+          "owner": "Emerson Clark",
+          "dueDate": "2026-10-16",
+          "recurrence": "Annual"
+        },
+        {
+          "id": "obligation-tracker-010",
+          "state": "scheduled",
+          "contractRef": "CTR-2026-044 — Management Review — Management Review",
+          "obligation": "Deliver quarterly uptime and incident report. — Management Review — Management Review",
+          "owner": "Hayden Kim",
+          "dueDate": "2026-10-18",
+          "recurrence": "Event-driven"
+        },
+        {
+          "id": "obligation-tracker-011",
+          "state": "scheduled",
+          "contractRef": "CTR-2026-044 — Exception Follow-up — Exception Follow-up",
+          "obligation": "Deliver quarterly uptime and incident report. — Exception Follow-up — Exception Follow-up",
+          "owner": "Jamie Rivera",
+          "dueDate": "2026-10-20",
+          "recurrence": "One-time"
+        },
+        {
+          "id": "obligation-tracker-012",
+          "state": "scheduled",
+          "contractRef": "CTR-2026-044 — Evidence Package — Evidence Package",
+          "obligation": "Deliver quarterly uptime and incident report. — Evidence Package — Evidence Package",
+          "owner": "Kai Thompson",
+          "dueDate": "2026-10-22",
+          "recurrence": "Monthly"
+        },
+        {
+          "id": "obligation-tracker-013",
+          "state": "scheduled",
+          "contractRef": "CTR-2026-044 — Planning Cycle — Planning Cycle",
+          "obligation": "Deliver quarterly uptime and incident report. — Planning Cycle — Planning Cycle",
+          "owner": "Logan Shah",
+          "dueDate": "2026-10-24",
+          "recurrence": "Quarterly"
+        },
+        {
+          "id": "obligation-tracker-014",
+          "state": "scheduled",
+          "contractRef": "CTR-2026-044 — Performance Review — Performance Review",
+          "obligation": "Deliver quarterly uptime and incident report. — Performance Review — Performance Review",
+          "owner": "Parker Evans",
+          "dueDate": "2026-10-26",
+          "recurrence": "Annual"
+        },
+        {
+          "id": "obligation-tracker-015",
+          "state": "scheduled",
+          "contractRef": "CTR-2026-044 — Final Verification — Final Verification",
+          "obligation": "Deliver quarterly uptime and incident report. — Final Verification — Final Verification",
+          "owner": "Quinn Murphy",
+          "dueDate": "2026-10-28",
+          "recurrence": "Event-driven"
+        }
+      ]
     },
     {
-      "id": "deal-room-qa", "title": "Deal Room Q&A", "description": "Route questions to owners, cite evidence, approve answers, and preserve an exportable Q&A record.",
-      "fields": [{"key":"dealRef","label":"Deal Reference","type":"text","required":true},{"key":"question","label":"Question","type":"textarea","required":true},{"key":"requester","label":"Requester","type":"text","required":true},{"key":"answerOwner","label":"Answer Owner","type":"text","required":true},{"key":"evidenceReferences","label":"Evidence References","type":"textarea","required":true}],
-      "states": ["submitted","routed","draft-answer","approval","answered","returned"],
-      "transitions": [{"id":"route","label":"Route Question","from":["submitted"],"to":"routed"},{"id":"draft","label":"Draft Answer","from":["routed","returned"],"to":"draft-answer"},{"id":"review","label":"Request Approval","from":["draft-answer"],"to":"approval"},{"id":"approve","label":"Publish Answer","from":["approval"],"to":"answered"},{"id":"return","label":"Return Answer","from":["approval"],"to":"returned"}],
-      "seeds": [{"id":"question-1001","state":"submitted","dealRef":"DEAL-2026-019","question":"Which customer-data subprocessors are currently authorized?","requester":"Buyer Privacy Counsel","answerOwner":"Privacy Lead","evidenceReferences":"Diligence index items PRIV-03 and PRIV-07"}]
+      "id": "deal-room-qa",
+      "title": "Deal Room Q&A",
+      "description": "Route questions to owners, cite evidence, approve answers, and preserve an exportable Q&A record.",
+      "fields": [
+        {
+          "key": "dealRef",
+          "label": "Deal Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "question",
+          "label": "Question",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "requester",
+          "label": "Requester",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "answerOwner",
+          "label": "Answer Owner",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "evidenceReferences",
+          "label": "Evidence References",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "states": [
+        "submitted",
+        "routed",
+        "draft-answer",
+        "approval",
+        "answered",
+        "returned"
+      ],
+      "transitions": [
+        {
+          "id": "route",
+          "label": "Route Question",
+          "from": [
+            "submitted"
+          ],
+          "to": "routed"
+        },
+        {
+          "id": "draft",
+          "label": "Draft Answer",
+          "from": [
+            "routed",
+            "returned"
+          ],
+          "to": "draft-answer"
+        },
+        {
+          "id": "review",
+          "label": "Request Approval",
+          "from": [
+            "draft-answer"
+          ],
+          "to": "approval"
+        },
+        {
+          "id": "approve",
+          "label": "Publish Answer",
+          "from": [
+            "approval"
+          ],
+          "to": "answered"
+        },
+        {
+          "id": "return",
+          "label": "Return Answer",
+          "from": [
+            "approval"
+          ],
+          "to": "returned"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "deal-room-qa-001",
+          "state": "submitted",
+          "dealRef": "DEAL-2026-019 — North Region — North Region",
+          "question": "Which customer-data subprocessors are currently authorized? — North Region — North Region",
+          "requester": "Buyer Privacy Counsel — North Region — North Region",
+          "answerOwner": "Avery Morgan",
+          "evidenceReferences": "CONTRACT-N-0001"
+        },
+        {
+          "id": "deal-room-qa-002",
+          "state": "submitted",
+          "dealRef": "DEAL-2026-019 — Enterprise Account — Enterprise Account",
+          "question": "Which customer-data subprocessors are currently authorized? — Enterprise Account — Enterprise Account",
+          "requester": "Buyer Privacy Counsel — Enterprise Account — Enterprise Account",
+          "answerOwner": "Jordan Lee",
+          "evidenceReferences": "CONTRACT-N-0002"
+        },
+        {
+          "id": "deal-room-qa-003",
+          "state": "submitted",
+          "dealRef": "DEAL-2026-019 — Quarterly Cycle — Quarterly Cycle",
+          "question": "Which customer-data subprocessors are currently authorized? — Quarterly Cycle — Quarterly Cycle",
+          "requester": "Buyer Privacy Counsel — Quarterly Cycle — Quarterly Cycle",
+          "answerOwner": "Taylor Brooks",
+          "evidenceReferences": "CONTRACT-N-0003"
+        },
+        {
+          "id": "deal-room-qa-004",
+          "state": "submitted",
+          "dealRef": "DEAL-2026-019 — Priority Queue — Priority Queue",
+          "question": "Which customer-data subprocessors are currently authorized? — Priority Queue — Priority Queue",
+          "requester": "Buyer Privacy Counsel — Priority Queue — Priority Queue",
+          "answerOwner": "Morgan Chen",
+          "evidenceReferences": "CONTRACT-N-0004"
+        },
+        {
+          "id": "deal-room-qa-005",
+          "state": "submitted",
+          "dealRef": "DEAL-2026-019 — Operations Review — Operations Review",
+          "question": "Which customer-data subprocessors are currently authorized? — Operations Review — Operations Review",
+          "requester": "Buyer Privacy Counsel — Operations Review — Operations Review",
+          "answerOwner": "Riley Patel",
+          "evidenceReferences": "CONTRACT-N-0005"
+        },
+        {
+          "id": "deal-room-qa-006",
+          "state": "submitted",
+          "dealRef": "DEAL-2026-019 — Customer Request — Customer Request",
+          "question": "Which customer-data subprocessors are currently authorized? — Customer Request — Customer Request",
+          "requester": "Buyer Privacy Counsel — Customer Request — Customer Request",
+          "answerOwner": "Casey Nguyen",
+          "evidenceReferences": "CONTRACT-N-0006"
+        },
+        {
+          "id": "deal-room-qa-007",
+          "state": "submitted",
+          "dealRef": "DEAL-2026-019 — Compliance Check — Compliance Check",
+          "question": "Which customer-data subprocessors are currently authorized? — Compliance Check — Compliance Check",
+          "requester": "Buyer Privacy Counsel — Compliance Check — Compliance Check",
+          "answerOwner": "Cameron Diaz",
+          "evidenceReferences": "CONTRACT-N-0007"
+        },
+        {
+          "id": "deal-room-qa-008",
+          "state": "submitted",
+          "dealRef": "DEAL-2026-019 — Service Window — Service Window",
+          "question": "Which customer-data subprocessors are currently authorized? — Service Window — Service Window",
+          "requester": "Buyer Privacy Counsel — Service Window — Service Window",
+          "answerOwner": "Drew Wilson",
+          "evidenceReferences": "CONTRACT-N-0008"
+        },
+        {
+          "id": "deal-room-qa-009",
+          "state": "submitted",
+          "dealRef": "DEAL-2026-019 — Quality Sample — Quality Sample",
+          "question": "Which customer-data subprocessors are currently authorized? — Quality Sample — Quality Sample",
+          "requester": "Buyer Privacy Counsel — Quality Sample — Quality Sample",
+          "answerOwner": "Emerson Clark",
+          "evidenceReferences": "CONTRACT-N-0009"
+        },
+        {
+          "id": "deal-room-qa-010",
+          "state": "submitted",
+          "dealRef": "DEAL-2026-019 — Management Review — Management Review",
+          "question": "Which customer-data subprocessors are currently authorized? — Management Review — Management Review",
+          "requester": "Buyer Privacy Counsel — Management Review — Management Review",
+          "answerOwner": "Hayden Kim",
+          "evidenceReferences": "CONTRACT-N-0010"
+        },
+        {
+          "id": "deal-room-qa-011",
+          "state": "submitted",
+          "dealRef": "DEAL-2026-019 — Exception Follow-up — Exception Follow-up",
+          "question": "Which customer-data subprocessors are currently authorized? — Exception Follow-up — Exception Follow-up",
+          "requester": "Buyer Privacy Counsel — Exception Follow-up — Exception Follow-up",
+          "answerOwner": "Jamie Rivera",
+          "evidenceReferences": "CONTRACT-N-0011"
+        },
+        {
+          "id": "deal-room-qa-012",
+          "state": "submitted",
+          "dealRef": "DEAL-2026-019 — Evidence Package — Evidence Package",
+          "question": "Which customer-data subprocessors are currently authorized? — Evidence Package — Evidence Package",
+          "requester": "Buyer Privacy Counsel — Evidence Package — Evidence Package",
+          "answerOwner": "Kai Thompson",
+          "evidenceReferences": "CONTRACT-N-0012"
+        },
+        {
+          "id": "deal-room-qa-013",
+          "state": "submitted",
+          "dealRef": "DEAL-2026-019 — Planning Cycle — Planning Cycle",
+          "question": "Which customer-data subprocessors are currently authorized? — Planning Cycle — Planning Cycle",
+          "requester": "Buyer Privacy Counsel — Planning Cycle — Planning Cycle",
+          "answerOwner": "Logan Shah",
+          "evidenceReferences": "CONTRACT-N-0013"
+        },
+        {
+          "id": "deal-room-qa-014",
+          "state": "submitted",
+          "dealRef": "DEAL-2026-019 — Performance Review — Performance Review",
+          "question": "Which customer-data subprocessors are currently authorized? — Performance Review — Performance Review",
+          "requester": "Buyer Privacy Counsel — Performance Review — Performance Review",
+          "answerOwner": "Parker Evans",
+          "evidenceReferences": "CONTRACT-N-0014"
+        },
+        {
+          "id": "deal-room-qa-015",
+          "state": "submitted",
+          "dealRef": "DEAL-2026-019 — Final Verification — Final Verification",
+          "question": "Which customer-data subprocessors are currently authorized? — Final Verification — Final Verification",
+          "requester": "Buyer Privacy Counsel — Final Verification — Final Verification",
+          "answerOwner": "Quinn Murphy",
+          "evidenceReferences": "CONTRACT-N-0015"
+        }
+      ]
     },
     {
-      "id": "legal-summary-export", "title": "Exportable Legal Summary", "description": "Generate a reviewable executive summary of red flags, obligations, renewal risks, and diligence exceptions.",
-      "fields": [{"key":"matterRef","label":"Matter Reference","type":"text","required":true},{"key":"summaryScope","label":"Summary Scope","type":"select","required":true,"options":["Contract","Deal","Portfolio"]},{"key":"format","label":"Export Format","type":"select","required":true,"options":["PDF","DOCX","CSV"]},{"key":"requestedBy","label":"Requested By","type":"text","required":true},{"key":"deliveryMethod","label":"Delivery Method","type":"select","required":true,"options":["Local download","Manual transfer","Configured repository"]}],
-      "states": ["queued","generating","legal-review","approved","exported","failed"],
-      "transitions": [{"id":"generate","label":"Generate Summary","from":["queued","failed"],"to":"generating"},{"id":"review","label":"Start Legal Review","from":["generating"],"to":"legal-review"},{"id":"approve","label":"Approve Summary","from":["legal-review"],"to":"approved"},{"id":"export","label":"Export Summary","from":["approved"],"to":"exported"},{"id":"fail","label":"Record Failure","from":["generating"],"to":"failed"}],
-      "seeds": [{"id":"summary-job-1001","state":"queued","matterRef":"DEAL-2026-019","summaryScope":"Deal","format":"PDF","requestedBy":"Transaction Counsel","deliveryMethod":"Local download"}]
+      "id": "legal-summary-export",
+      "title": "Exportable Legal Summary",
+      "description": "Generate a reviewable executive summary of red flags, obligations, renewal risks, and diligence exceptions.",
+      "fields": [
+        {
+          "key": "matterRef",
+          "label": "Matter Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "summaryScope",
+          "label": "Summary Scope",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Contract",
+            "Deal",
+            "Portfolio"
+          ]
+        },
+        {
+          "key": "format",
+          "label": "Export Format",
+          "type": "select",
+          "required": true,
+          "options": [
+            "PDF",
+            "DOCX",
+            "CSV"
+          ]
+        },
+        {
+          "key": "requestedBy",
+          "label": "Requested By",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "deliveryMethod",
+          "label": "Delivery Method",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Local download",
+            "Manual transfer",
+            "Configured repository"
+          ]
+        }
+      ],
+      "states": [
+        "queued",
+        "generating",
+        "legal-review",
+        "approved",
+        "exported",
+        "failed"
+      ],
+      "transitions": [
+        {
+          "id": "generate",
+          "label": "Generate Summary",
+          "from": [
+            "queued",
+            "failed"
+          ],
+          "to": "generating"
+        },
+        {
+          "id": "review",
+          "label": "Start Legal Review",
+          "from": [
+            "generating"
+          ],
+          "to": "legal-review"
+        },
+        {
+          "id": "approve",
+          "label": "Approve Summary",
+          "from": [
+            "legal-review"
+          ],
+          "to": "approved"
+        },
+        {
+          "id": "export",
+          "label": "Export Summary",
+          "from": [
+            "approved"
+          ],
+          "to": "exported"
+        },
+        {
+          "id": "fail",
+          "label": "Record Failure",
+          "from": [
+            "generating"
+          ],
+          "to": "failed"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "legal-summary-export-001",
+          "state": "queued",
+          "matterRef": "DEAL-2026-019 — North Region — North Region",
+          "summaryScope": "Contract",
+          "format": "PDF",
+          "requestedBy": "Transaction Counsel — North Region — North Region",
+          "deliveryMethod": "Local download"
+        },
+        {
+          "id": "legal-summary-export-002",
+          "state": "queued",
+          "matterRef": "DEAL-2026-019 — Enterprise Account — Enterprise Account",
+          "summaryScope": "Deal",
+          "format": "DOCX",
+          "requestedBy": "Transaction Counsel — Enterprise Account — Enterprise Account",
+          "deliveryMethod": "Manual transfer"
+        },
+        {
+          "id": "legal-summary-export-003",
+          "state": "queued",
+          "matterRef": "DEAL-2026-019 — Quarterly Cycle — Quarterly Cycle",
+          "summaryScope": "Portfolio",
+          "format": "CSV",
+          "requestedBy": "Transaction Counsel — Quarterly Cycle — Quarterly Cycle",
+          "deliveryMethod": "Configured repository"
+        },
+        {
+          "id": "legal-summary-export-004",
+          "state": "queued",
+          "matterRef": "DEAL-2026-019 — Priority Queue — Priority Queue",
+          "summaryScope": "Contract",
+          "format": "PDF",
+          "requestedBy": "Transaction Counsel — Priority Queue — Priority Queue",
+          "deliveryMethod": "Local download"
+        },
+        {
+          "id": "legal-summary-export-005",
+          "state": "queued",
+          "matterRef": "DEAL-2026-019 — Operations Review — Operations Review",
+          "summaryScope": "Deal",
+          "format": "DOCX",
+          "requestedBy": "Transaction Counsel — Operations Review — Operations Review",
+          "deliveryMethod": "Manual transfer"
+        },
+        {
+          "id": "legal-summary-export-006",
+          "state": "queued",
+          "matterRef": "DEAL-2026-019 — Customer Request — Customer Request",
+          "summaryScope": "Portfolio",
+          "format": "CSV",
+          "requestedBy": "Transaction Counsel — Customer Request — Customer Request",
+          "deliveryMethod": "Configured repository"
+        },
+        {
+          "id": "legal-summary-export-007",
+          "state": "queued",
+          "matterRef": "DEAL-2026-019 — Compliance Check — Compliance Check",
+          "summaryScope": "Contract",
+          "format": "PDF",
+          "requestedBy": "Transaction Counsel — Compliance Check — Compliance Check",
+          "deliveryMethod": "Local download"
+        },
+        {
+          "id": "legal-summary-export-008",
+          "state": "queued",
+          "matterRef": "DEAL-2026-019 — Service Window — Service Window",
+          "summaryScope": "Deal",
+          "format": "DOCX",
+          "requestedBy": "Transaction Counsel — Service Window — Service Window",
+          "deliveryMethod": "Manual transfer"
+        },
+        {
+          "id": "legal-summary-export-009",
+          "state": "queued",
+          "matterRef": "DEAL-2026-019 — Quality Sample — Quality Sample",
+          "summaryScope": "Portfolio",
+          "format": "CSV",
+          "requestedBy": "Transaction Counsel — Quality Sample — Quality Sample",
+          "deliveryMethod": "Configured repository"
+        },
+        {
+          "id": "legal-summary-export-010",
+          "state": "queued",
+          "matterRef": "DEAL-2026-019 — Management Review — Management Review",
+          "summaryScope": "Contract",
+          "format": "PDF",
+          "requestedBy": "Transaction Counsel — Management Review — Management Review",
+          "deliveryMethod": "Local download"
+        },
+        {
+          "id": "legal-summary-export-011",
+          "state": "queued",
+          "matterRef": "DEAL-2026-019 — Exception Follow-up — Exception Follow-up",
+          "summaryScope": "Deal",
+          "format": "DOCX",
+          "requestedBy": "Transaction Counsel — Exception Follow-up — Exception Follow-up",
+          "deliveryMethod": "Manual transfer"
+        },
+        {
+          "id": "legal-summary-export-012",
+          "state": "queued",
+          "matterRef": "DEAL-2026-019 — Evidence Package — Evidence Package",
+          "summaryScope": "Portfolio",
+          "format": "CSV",
+          "requestedBy": "Transaction Counsel — Evidence Package — Evidence Package",
+          "deliveryMethod": "Configured repository"
+        },
+        {
+          "id": "legal-summary-export-013",
+          "state": "queued",
+          "matterRef": "DEAL-2026-019 — Planning Cycle — Planning Cycle",
+          "summaryScope": "Contract",
+          "format": "PDF",
+          "requestedBy": "Transaction Counsel — Planning Cycle — Planning Cycle",
+          "deliveryMethod": "Local download"
+        },
+        {
+          "id": "legal-summary-export-014",
+          "state": "queued",
+          "matterRef": "DEAL-2026-019 — Performance Review — Performance Review",
+          "summaryScope": "Deal",
+          "format": "DOCX",
+          "requestedBy": "Transaction Counsel — Performance Review — Performance Review",
+          "deliveryMethod": "Manual transfer"
+        },
+        {
+          "id": "legal-summary-export-015",
+          "state": "queued",
+          "matterRef": "DEAL-2026-019 — Final Verification — Final Verification",
+          "summaryScope": "Portfolio",
+          "format": "CSV",
+          "requestedBy": "Transaction Counsel — Final Verification — Final Verification",
+          "deliveryMethod": "Configured repository"
+        }
+      ]
     }
   ],
   "resources": [
-    {"name":"contract_upload_batches","type":"table","workflowId":"contract-upload"},{"name":"contract_file_extractions","type":"table","workflowId":"contract-upload"},
-    {"name":"clause_extractions","type":"table","workflowId":"clause-extraction"},{"name":"clause_extraction_findings","type":"table","workflowId":"clause-extraction"},
-    {"name":"contract_risk_matrices","type":"table","workflowId":"risk-matrix"},{"name":"risk_matrix_factors","type":"table","workflowId":"risk-matrix"},
-    {"name":"redline_suggestions","type":"table","workflowId":"redline-suggestions"},{"name":"redline_versions","type":"table","workflowId":"redline-suggestions"},
-    {"name":"diligence_checklists","type":"table","workflowId":"diligence-checklist"},{"name":"diligence_items","type":"table","workflowId":"diligence-checklist"},{"name":"diligence_exceptions","type":"table","workflowId":"diligence-checklist"},
-    {"name":"obligation_events","type":"table","workflowId":"obligation-tracker"},{"name":"obligation_evidence","type":"table","workflowId":"obligation-tracker"},
-    {"name":"deal_room_questions","type":"table","workflowId":"deal-room-qa"},{"name":"deal_room_answers","type":"table","workflowId":"deal-room-qa"},{"name":"deal_room_references","type":"table","workflowId":"deal-room-qa"},
-    {"name":"legal_summary_exports","type":"table","workflowId":"legal-summary-export"},{"name":"summary_generation_jobs","type":"table","workflowId":"legal-summary-export"}
+    {
+      "name": "contract_upload_batches",
+      "type": "table",
+      "workflowId": "contract-upload"
+    },
+    {
+      "name": "contract_file_extractions",
+      "type": "table",
+      "workflowId": "contract-upload"
+    },
+    {
+      "name": "clause_extractions",
+      "type": "table",
+      "workflowId": "clause-extraction"
+    },
+    {
+      "name": "clause_extraction_findings",
+      "type": "table",
+      "workflowId": "clause-extraction"
+    },
+    {
+      "name": "contract_risk_matrices",
+      "type": "table",
+      "workflowId": "risk-matrix"
+    },
+    {
+      "name": "risk_matrix_factors",
+      "type": "table",
+      "workflowId": "risk-matrix"
+    },
+    {
+      "name": "redline_suggestions",
+      "type": "table",
+      "workflowId": "redline-suggestions"
+    },
+    {
+      "name": "redline_versions",
+      "type": "table",
+      "workflowId": "redline-suggestions"
+    },
+    {
+      "name": "diligence_checklists",
+      "type": "table",
+      "workflowId": "diligence-checklist"
+    },
+    {
+      "name": "diligence_items",
+      "type": "table",
+      "workflowId": "diligence-checklist"
+    },
+    {
+      "name": "diligence_exceptions",
+      "type": "table",
+      "workflowId": "diligence-checklist"
+    },
+    {
+      "name": "obligation_events",
+      "type": "table",
+      "workflowId": "obligation-tracker"
+    },
+    {
+      "name": "obligation_evidence",
+      "type": "table",
+      "workflowId": "obligation-tracker"
+    },
+    {
+      "name": "deal_room_questions",
+      "type": "table",
+      "workflowId": "deal-room-qa"
+    },
+    {
+      "name": "deal_room_answers",
+      "type": "table",
+      "workflowId": "deal-room-qa"
+    },
+    {
+      "name": "deal_room_references",
+      "type": "table",
+      "workflowId": "deal-room-qa"
+    },
+    {
+      "name": "legal_summary_exports",
+      "type": "table",
+      "workflowId": "legal-summary-export"
+    },
+    {
+      "name": "summary_generation_jobs",
+      "type": "table",
+      "workflowId": "legal-summary-export"
+    }
   ]
 }

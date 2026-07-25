@@ -11,20 +11,20 @@
     "AISportsAgentContractAnalyzer",
     "AIStrategicSourcingNegotiation"
   ],
-  "featureCount": 263,
-  "candidateFeatureCount": 411,
-  "eliminatedSimilarFeatures": 148,
-  "evidenceCount": 679,
-  "aiPageCount": 0,
-  "sourceAIPageCount": 0,
+  "featureCount": 262,
+  "candidateFeatureCount": 423,
+  "eliminatedSimilarFeatures": 161,
+  "evidenceCount": 701,
+  "aiPageCount": 2,
+  "sourceAIPageCount": 2,
   "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
   "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
   "database": "database.sqlite",
   "databaseSeed": {
-    "seededProjects": 2,
-    "seededTables": 28,
-    "seededRows": 430
+    "seededProjects": 1,
+    "seededTables": 14,
+    "seededRows": 210
   },
-  "visibleFeatureCount": 69,
+  "visibleFeatureCount": 43,
   "featureVisibilityMode": "seeded-or-ai"
 }
